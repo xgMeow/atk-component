@@ -8,7 +8,7 @@ Python 通过接口模块 ATKComponentPythonModule 使用 Component 模式：先
 
 ### 运行环境
 
-案例脚本需由 Python 3.8 解释运行：Windows 下使用 `python` 命令，Linux 下使用 `python3.8` 命令；系统中存在多个 Python 版本时，需显式指定 3.8 版本。ATK 安装目录 `IntegratingWithATK/python-3.8.0-embed-amd64` 下提供了嵌入式 Python 3.8 解释器 python.exe，也可直接使用。
+案例脚本需由 Python 3.8 解释运行：Windows 下使用 `python` 命令，Linux 下使用 `python3.8` 命令；系统中存在多个 Python 版本时，需显式指定 3.8 版本。ATK 安装目录 `Python\_internal` 下提供了 Python 3.12 解释器 python.exe，也可直接使用。
 
 \image html python-intro-2.png "嵌入式Python解释器文件"
 
@@ -58,12 +58,6 @@ Linux：
 sed -i 's/\r$//' GetAllDeps.sh && ./GetAllDeps.sh Python
 ```
 
-复制出的依赖文件主要包括：
-
-- `ATKComponentPythonModule.py`：ATK Component 模式接口模块，提供 Component 模式下所有公用类对象与函数的接口封装。
-- `_ATKComponentPythonModule.pyd`：ATK Component 模式动态库，供接口模块调用，包含 Component 模式下所有公用类对象与函数的具体实现；Linux 下为对应的动态库文件。
-- `AstroLib.dll` 等其他 Component 模式运行所需的依赖动态库。
-
 \image html python-intro-1.png "依赖文件"
 
 ### 3. 复制 AstroData
@@ -98,7 +92,7 @@ Linux：
 python3.8 ATKComponentPythonTest.py
 ```
 
-案例在 Python 3.8.0 下测试通过，请使用 Python 3.8 运行；Linux 下系统存在多个 Python 版本时，需按上面的命令显式使用 `python3.8`，避免 `python` 指向其他版本导致接口模块导入失败。若不希望单独安装 Python，Windows 下也可使用 ATK 自带的嵌入式解释器，将命令中的 `python` 替换为 `..\python-3.8.0-embed-amd64\python.exe`。
+案例在 Python 3.8.0 下测试通过，请使用 Python 3.8 运行；Linux 下系统存在多个 Python 版本时，需按上面的命令显式使用 `python3.8`，避免 `python` 指向其他版本导致接口模块导入失败。若不希望单独安装 Python，Windows 下也可使用 ATK 自带的嵌入式解释器，将命令中的 `python` 替换为 `..\..\..\Python\_internal\python.exe`。
 
 ## 三、案例实现
 
@@ -519,16 +513,16 @@ pIAtkObjectRoot.CloseScenario();
 
 成功运行Python案例脚本ATKComponentPythonTest.py之后，会在cmd命令框中输出数据报告目录，效果如下图所示。
 
-\image html python-result-1.png "cmd命令框输出"
+\image html result-1.png "cmd命令框输出"
 
 同时生成的还有：卫星数据报告J2000 Position Velocity.txt以及轨道快速转移想定文件FastTransfer.xml。以上文件均存放在输出目录Output，如下图所示。
 
-\image html python-result-2.png "生成的想定与数据报告"
+\image html result-2.png "生成的想定与数据报告"
 
 打开ATK检查生成的想定文件，选择轨道快速转移想定文件FastTransfer.xml，点击“开始”按钮运行动画，拉动下方时间轴查看二维视图下的轨迹效果，如下图所示。
 
-\image html python-result-3.png "二维视图下的轨道快速转移效果图"
+\image html result-3.png "二维视图下的轨道快速转移效果图"
 
 点击ATK“三维视图”按钮切换至三维视图，查看三维效果，如下图所示。
 
-\image html python-result-4.png "三维视图下的轨道快速转移效果图"
+\image html result-4.png "三维视图下的轨道快速转移效果图"

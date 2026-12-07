@@ -73,11 +73,6 @@ Linux：
 sed -i 's/\r$//' GetAllDeps.sh && ./GetAllDeps.sh Java
 ```
 
-复制出的依赖文件主要包括：
-
-- `ATKComponentJava.jar`：ATK Component 模式接口类封装包，提供 Component 模式下所有公用类对象与函数的接口封装。
-- `ATKComponentJava.dll`：ATK Component 模式 Java 接口动态库，提供 Component 模式的 Java 调用，并链接加载同目录下的其他依赖动态库；Linux 下为对应的动态库文件。
-
 \image html java-deps-1.png "依赖文件"
 
 ### 3. 复制 AstroData
@@ -300,13 +295,13 @@ public class ATKComponentJavaTest{
 ## 四、案例结果
 
 1. 成功执行Java案例脚本ATKComponentJavaTest.java，会在cmd命令框中输出数据报告目录。
-\image html java-result-1.png "cmd命令框输出"
+\image html result-1.png "cmd命令框输出"
 2. 同时生成的还有卫星数据报告J2000 Position Velocity.txt以及轨道快速转移想定文件FastTransfer.xml，以上文件均存放在输出目录Output。
-\image html java-result-2.png "生成的想定文件与数据报告"
+\image html result-2.png "生成的想定文件与数据报告"
 3. 打开ATK检查生成的想定文件，选择轨道快速转移想定文件FastTransfer.xml，点击“开始”按钮运行动画，拉动下方时间轴查看二维视图下的轨迹效果。
-\image html java-result-3.png "二维视图下的轨道快速转移效果图"
+\image html result-3.png "二维视图下的轨道快速转移效果图"
 4. 点击ATK“三维视图”按钮切换至三维视图，查看三维效果。
-\image html java-result-4.png "三维视图下的轨道快速转移效果图"
+\image html result-4.png "三维视图下的轨道快速转移效果图"
 
 ## 五、可见性案例参考
 

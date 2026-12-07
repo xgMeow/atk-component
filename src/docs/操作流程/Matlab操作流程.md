@@ -7,8 +7,6 @@ MATLAB 通过 .m 脚本调用 Java 封装包使用 Component 模式。以下依�
 本案例实现半径为6700km的近地停泊轨道（LEO轨道）快速转移到半径为42164.197km的地球同步轨道（GEO轨道）的轨道机动规划设计。案例基于Component模式，通过MATLAB软件(R2015b/R2021b/R2024b)运行.m脚本调Java封装包实现。
 本案例依赖以下文件（均包含在 `IntegratingWithATK\component\Java`）：
 
-- initATK.m，MATLAB初始化脚本，初始化依赖路径，将java封装包添加到调用环境，并加载依赖动态库，如图所示；
-
 - ATKComponentJava.jar，ATKComponent模式接口类封装包，提供Component模式下所有公用类对象与函数的接口封装；
 
 - ATKComponentJava.dll，ATK Component模式Java接口动态库，提供Component模式的Java调用，并链接加载同目录的其他依赖动态库；
@@ -191,12 +189,12 @@ strReportFilePath
 
 成功运行MATLAB案例脚本ATKComponentMATLABTest.m，会生成卫星数据报告“J2000 Position Velocity.txt”以及轨道快速转移想定文件“FastTransfer.xml”。以上文件均存放在输出目录Output，如图所示。
 
-\image html MATLAB-result-1.png "生成的想定与数据报告"
+\image html result-2.png "生成的想定与数据报告"
 
 打开ATK检查生成的想定文件，选择轨道快速转移想定文件“FastTransfer.xml”，点击“开始”按钮运行动画，拉动下方时间轴查看二维视图下的轨迹效果，如图所示。
 
-\image html MATLAB-result-2.png "ATK二维视图下的轨道快速转移效果图"
+\image html result-3.png "ATK二维视图下的轨道快速转移效果图"
 
 点击ATK“三维视图”按钮切换至三维视图，查看三维效果，如图所示。
 
-\image html MATLAB-result-3.png "ATK三维视图下的轨道快速转移效果图"
+\image html result-4.png "ATK三维视图下的轨道快速转移效果图"
