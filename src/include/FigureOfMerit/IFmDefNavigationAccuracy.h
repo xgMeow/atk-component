@@ -5,6 +5,7 @@ class IFmUncertainties;
 
 ///
 /// 品质因子定义：导航精度
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IFmDefNavigationAccuracy :public IFmDefDilutionOfPrecision
 {

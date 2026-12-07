@@ -4,6 +4,7 @@ struct GfxFOMGraphics;
 
 ///
 /// 色阶
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IFmGfxRampColor
 {

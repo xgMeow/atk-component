@@ -7,6 +7,7 @@ class CSensor;
 
 ///
 /// 指向：旋转
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ISnPtSpinning : public ISnPointing
 {

@@ -11,6 +11,7 @@ class CObjManage;
 
 ///
 /// 机动分析
+/// @ingroup by_tool
 ///
 class IATKOBJECT_API IMnvPODDataBaseDetection
 {

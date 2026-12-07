@@ -7,6 +7,7 @@ class IVeLvInitialState;
 
 ///
 /// 简单上升预报器
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVePropagatorSimpleAscent : public IVePropagator
 {

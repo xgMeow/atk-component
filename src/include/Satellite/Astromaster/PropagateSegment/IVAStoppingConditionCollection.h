@@ -13,6 +13,7 @@ class IVAStoppingConditionElement;
 
 ///
 /// 停止条件元素集合
+/// @ingroup by_maneuver
 ///
 class IATKOBJECT_API IVAStoppingConditionCollection
 {
@@ -25,33 +26,28 @@ public:
 
 	//********************************************************************
 	/// 添加停止条件
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strConditionName  停止条件名称,Duration/Altitude/Apoapsis/Argument_of_Latitude/AscendingNode/DescendingNode/
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strConditionName  停止条件名称,Duration/Altitude/Apoapsis/Argument_of_Latitude/AscendingNode/DescendingNode/
 	///                           Epoch/Longitude/Latitude/Mean_Anomaly/Periapsis/R_Magnitude/True_Anomaly/
     ///                           X-Y_Plane_Cross/Y-Z_Plane_Cross/Z-X_Plane_Cross/AscToDesc/DescToAsc/StateCalc
-	/// @Return	停止条件属性
+	/// @return	停止条件属性
 	//********************************************************************
 	IVAStoppingConditionElement* Add(std::string strConditionName);
 
 	//********************************************************************
 	/// 移除停止条件
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	nIndex  按添加顺序排序，从0开始
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	nIndex  按添加顺序排序，从0开始
 	//********************************************************************
 	void Remove(int nIndex);
 
 	//********************************************************************
 	/// 移除停止条件
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strName  停止条件名称
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strName  停止条件名称
 	//********************************************************************
 	void Remove(std::string strName);
 

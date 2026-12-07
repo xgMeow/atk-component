@@ -8,6 +8,7 @@ class IShVO;
 
 ///
 /// 舰船
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IShip :public IAtkObject
 {

@@ -6,6 +6,7 @@ struct CCRFilter;
 
 ///
 /// 滤波器 Bessel
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IRFFilterModelBessel :public IRFFilterModel
 {

@@ -4,6 +4,7 @@
 
 ///
 /// 增量：固定速度与最小偏心率
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeLaunchControlFixedDeltaVMinEcc : public IVeLaunchControl
 {

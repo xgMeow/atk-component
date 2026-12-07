@@ -7,6 +7,7 @@ class IVeGfxIntervalsCollection;
 
 ///
 /// 二维显示属性
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IVeGfxAttributesCustom : public IVeGfxAttributesDisplayState
 {

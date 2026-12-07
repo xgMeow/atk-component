@@ -6,6 +6,7 @@ class CSensor;
 
 ///
 /// 传感器二维投影
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API ISnProjection
 {

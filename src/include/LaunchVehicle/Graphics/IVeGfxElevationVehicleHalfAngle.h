@@ -5,6 +5,7 @@ struct CGfxSwath;
 
 ///
 /// 飞行器半锥角 飞行器半锥角包络
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IVeGfxElevationVehicleHalfAngle : public IVeGfxElevation
 {

@@ -8,6 +8,7 @@ class IFmDefinitionData;
 
 ///
 /// 品质因子定义：多重覆盖
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IFmDefCompute :public IFmDefinition
 {

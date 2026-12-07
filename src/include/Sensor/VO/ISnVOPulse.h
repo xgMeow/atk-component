@@ -5,6 +5,7 @@ class CSensor;
 
 ///
 /// 传感器三维脉冲
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API ISnVOPulse
 {

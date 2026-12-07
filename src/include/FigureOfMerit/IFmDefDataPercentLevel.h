@@ -4,6 +4,7 @@
 
 ///
 /// 品质因子定义数据：百分比高于
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IFmDefDataPercentLevel :public IFmDefinitionData
 {

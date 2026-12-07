@@ -6,6 +6,7 @@ class IPlanetProjection;
 
 ///
 /// 三维姿态球行星投影列表
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IPlanetProjectionCollection
 {

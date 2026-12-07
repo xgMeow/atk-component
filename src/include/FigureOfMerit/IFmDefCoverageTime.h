@@ -4,6 +4,7 @@
 
 ///
 /// 品质因子定义：覆盖时间
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IFmDefCoverageTime :public IFmDefCompute
 {

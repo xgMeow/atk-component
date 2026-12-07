@@ -4,6 +4,7 @@
 
 ///
 /// 品质因子定义：数据时龄
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IFmDefAgeOfData :public IFmDefCompute
 {

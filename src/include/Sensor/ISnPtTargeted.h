@@ -14,6 +14,7 @@ class CSensor;
 
 ///
 /// 指向：目标定向
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ISnPtTargeted : public ISnPointing
 {

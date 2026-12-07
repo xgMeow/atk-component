@@ -4,6 +4,7 @@ struct CObjData;
 
 ///
 /// 姿态：STK文件
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeAttitudeStkExternal : public IVeAttitude
 {

@@ -7,6 +7,7 @@ class CAsStateCalc;
 
 ///
 /// 计算量RadOfApoapsis
+/// @ingroup by_maneuver
 ///
 class IATKOBJECT_API IVAStateCalcRadOfApoapsis : public IComponentInfo
 {
@@ -19,35 +20,31 @@ public:
 
 	//********************************************************************
 	/// 设置中心天体名称
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strCBName   中心天体名称，例：Earth，Moon，Mars
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strCBName   中心天体名称，例：Earth，Moon，Mars
 	//********************************************************************
 	void SetCentralBodyName(std::string strCBName);
 	//********************************************************************
 	/// 获得中心天体名称
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	中心天体名称
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	中心天体名称
 	//********************************************************************
 	std::string GetCentralBodyName();
 
 	//********************************************************************
 	/// 设置名称相同计算量的类型
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	eElementType   名称相同计算量的类型
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	eElementType   名称相同计算量的类型
 	//********************************************************************
 	void SetElementType(EVACalcObjectElem eElementType);
 	//********************************************************************
 	/// 获得名称相同计算量的类型
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	名称相同计算量的类型
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	名称相同计算量的类型
 	//********************************************************************
 	EVACalcObjectElem GetElementType() { return m_ElementType; }
 

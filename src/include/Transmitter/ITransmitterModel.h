@@ -6,6 +6,7 @@
 
 ///
 /// 发射器模型：基类
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ITransmitterModel :public IClassInfo
 {

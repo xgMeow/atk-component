@@ -4,6 +4,7 @@ class CAntenna;
 
 ///
 /// 天线指向偏移
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ICartesian3Vector
 {

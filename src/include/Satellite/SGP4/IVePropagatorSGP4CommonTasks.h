@@ -6,6 +6,7 @@ class IVePropagatorSGP4;
 
 ///
 /// SGP4段添加
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVePropagatorSGP4CommonTasks
 {

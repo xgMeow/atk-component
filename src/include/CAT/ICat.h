@@ -24,6 +24,7 @@ typedef struct AsTCatRes
 
 ///
 /// 接近分析
+/// @ingroup by_tool
 ///
 class IATKOBJECT_API ICat
 {
@@ -169,15 +170,12 @@ public:
 	/// 高级配置指针
 	/// @author	Dong Min
 	/// @date	2025-09-20
-	/// @return	
 	//********************************************************************
 	ICATAdvance* GetAdvance();
 
 
 	//********************************************************************
 	/// 接近分析计算
-	/// @author	
-	/// @date	
 	/// @param[in]	primElem 主目标卫星轨道根数 a, e, i, raan，argper，ma
 	/// @param[in]	secElems 次目标卫星轨道根数 a, e, i, raan，argper，ma
 	/// @param[in]	OrbPropType 轨道预报模型，与卫星对象对应

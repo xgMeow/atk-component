@@ -4,6 +4,7 @@
 
 ///
 /// 品质因子定义数据：最大值最小值
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IFmDefDataMinMax :public IFmDefinitionData
 {

@@ -6,6 +6,7 @@ class CMCSRPOSequence;
 
 ///
 /// 轨道预报
+/// @ingroup by_maneuver
 ///
 class IATKOBJECT_API IVAPropagator
 {
@@ -19,376 +20,328 @@ public:
 
 	//********************************************************************
 	/// 设置轨道预报中心天体名称
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strPropagatorName   轨道预报中心天体名称
-	/// @Return				
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strPropagatorName   轨道预报中心天体名称
 	//********************************************************************
 	void SetPropagatorName(std::string strPropagatorName);
 	//********************************************************************
 	/// 获得轨道预报中心天体名称
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	轨道预报中心天体名称
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	轨道预报中心天体名称
 	//********************************************************************
 	std::string GetPropagatorName();
 
 	//********************************************************************
 	/// 设置引力场模型
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strGravModel   引力场模型
-	/// @Return				
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strGravModel   引力场模型
 	//********************************************************************
 	void SetGravModel(std::string strGravModel);
 	//********************************************************************
 	/// 获得引力场模型
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	引力场模型
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	引力场模型
 	//********************************************************************
 	std::string GetGravModel();
 
 	//********************************************************************
 	/// 设置引力场次数
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	nMaxOrder   引力场次数
-	/// @Return				
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	nMaxOrder   引力场次数
 	//********************************************************************
 	void SetMaxOrder(int nMaxOrder);
 	//********************************************************************
 	/// 获得引力场次数
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	引力场次数
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	引力场次数
 	//********************************************************************
 	int GetMaxOrder();
 
 	//********************************************************************
 	/// 设置引力场阶数
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	nMaxDegree  引力场阶数
-	/// @Return				
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	nMaxDegree  引力场阶数
 	//********************************************************************
 	void SetMaxDegree(int nMaxDegree);
 	//********************************************************************
 	/// 获得引力场阶数
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	引力场阶数
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	引力场阶数
 	//********************************************************************
 	int GetMaxDegree();
 
 	//********************************************************************
 	/// 设置大气阻力摄动使用情况
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	bUseDrag   大气阻力摄动使用情况
-	/// @Return				
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	bUseDrag   大气阻力摄动使用情况
 	//********************************************************************
 	void SetUseDrag(bool bUseDrag);
 	//********************************************************************
 	/// 获得大气阻力摄动使用情况
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	大气阻力摄动使用情况
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	大气阻力摄动使用情况
 	//********************************************************************
 	bool GetUseDrag();
 
 	//********************************************************************
 	/// 设置大气阻力摄动大气模型
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strAtmModel   大气阻力摄动大气模型
-	/// @Return				
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strAtmModel   大气阻力摄动大气模型
 	//********************************************************************
 	void SetAtmModel(std::string strAtmModel);
 	//********************************************************************
 	/// 获得大气阻力摄动大气模型
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	大气阻力摄动大气模型
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	大气阻力摄动大气模型
 	//********************************************************************
 	std::string GetAtmModel();
 
 	//********************************************************************
 	/// 设置大气阻力系数
-	/// @Author	Dong Min
-	/// @Date	2025-12-26
-	/// @Input
-	/// @Param	dDragCd   大气阻力系数
-	/// @Return				
+	/// @author	Dong Min
+	/// @date	2025-12-26
+	/// @param[in]	dDragCd   大气阻力系数
 	//********************************************************************
 	void SetDragCd(double dDragCd);
 	//********************************************************************
 	/// 获得大气阻力系数
-	/// @Author	Dong Min
-	/// @Date	2025-12-26
-	/// @Return	大气阻力系数
+	/// @author	Dong Min
+	/// @date	2025-12-26
+	/// @return	大气阻力系数
 	//********************************************************************
 	double GetDragCd();
 
 	//********************************************************************
 	/// 设置大气阻力面积
-	/// @Author	Dong Min
-	/// @Date	2025-12-26
-	/// @Input
-	/// @Param	dDragArea   大气阻力面积
-	/// @Return				
+	/// @author	Dong Min
+	/// @date	2025-12-26
+	/// @param[in]	dDragArea   大气阻力面积
 	//********************************************************************
 	void SetDragArea(double dDragArea);
 	//********************************************************************
 	/// 获得大气阻力面积
-	/// @Author	Dong Min
-	/// @Date	2025-12-26
-	/// @Return	大气阻力面积
+	/// @author	Dong Min
+	/// @date	2025-12-26
+	/// @return	大气阻力面积
 	//********************************************************************
 	double GetDragArea();
 
 	//********************************************************************
 	/// 设置太阳辐射通量/地磁指数
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	bUseFluxGeoFile   太阳辐射通量/地磁指数
-	/// @Return				
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	bUseFluxGeoFile   太阳辐射通量/地磁指数
 	//********************************************************************
 	void SetUseFluxGeoFile(bool bUseFluxGeoFile);
 	//********************************************************************
 	/// 获得太阳辐射通量/地磁指数
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	太阳辐射通量/地磁指数
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	太阳辐射通量/地磁指数
 	//********************************************************************
 	bool GetUseFluxGeoFile();
 
 	//********************************************************************
 	/// 设置每日F10.7
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	nDailyF10p7   每日F10.7
-	/// @Return				
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	dDailyF10p7   每日F10.7
 	//********************************************************************
 	void SetDailyF10p7(double dDailyF10p7);
 	//********************************************************************
 	/// 获得每日F10.7
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	每日F10.7
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	每日F10.7
 	//********************************************************************
 	double GetDailyF10p7();
 
 	//********************************************************************
 	/// 设置平均F10.7
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	nF10p7   平均F10.7
-	/// @Return				
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	dF10p7   平均F10.7
 	//********************************************************************
 	void SetF10p7(double dF10p7);
 	//********************************************************************
 	/// 获得平均F10.7
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	平均F10.7
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	平均F10.7
 	//********************************************************************
 	double GetF10p7();
 
 	//********************************************************************
 	/// 设置地磁指数Ap
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	nAp   地磁指数Ap
-	/// @Return				
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	dAp   地磁指数Ap
 	//********************************************************************
 	void SetAp(double dAp);
 	//********************************************************************
 	/// 获得地磁指数Ap
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	地磁指数Ap
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	地磁指数Ap
 	//********************************************************************
 	double GetAp();
 
 	//********************************************************************
 	/// 设置太阳光压摄动
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	bUseSRP   太阳光压摄动
-	/// @Return				
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	bUseSRP   太阳光压摄动
 	//********************************************************************
 	void SetUseSRP(bool bUseSRP);
 	//********************************************************************
 	/// 获得太阳光压摄动
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	太阳光压摄动
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	太阳光压摄动
 	//********************************************************************
 	bool GetUseSRP();
 
 	//********************************************************************
 	/// 设置太阳光压系数
-	/// @Author	Dong Min
-	/// @Date	2025-12-26
-	/// @Input
-	/// @Param	dSRPCr   太阳光压系数
-	/// @Return				
+	/// @author	Dong Min
+	/// @date	2025-12-26
+	/// @param[in]	dSRPCr   太阳光压系数
 	//********************************************************************
 	void SetSRPCr(double dSRPCr);
 	//********************************************************************
 	/// 获得太阳光压系数
-	/// @Author	Dong Min
-	/// @Date	2025-12-26
-	/// @Return	太阳光压系数
+	/// @author	Dong Min
+	/// @date	2025-12-26
+	/// @return	太阳光压系数
 	//********************************************************************
 	double GetSRPCr();
 
 	//********************************************************************
 	/// 设置太阳光压面积
-	/// @Author	Dong Min
-	/// @Date	2025-12-26
-	/// @Input
-	/// @Param	dSRPArea   太阳光压面积
-	/// @Return				
+	/// @author	Dong Min
+	/// @date	2025-12-26
+	/// @param[in]	dSRPArea   太阳光压面积
 	//********************************************************************
 	void SetSRPArea(double dSRPArea);
 	//********************************************************************
 	/// 获得大气阻力面积
-	/// @Author	Dong Min
-	/// @Date	2025-12-26
-	/// @Return	大气阻力面积
+	/// @author	Dong Min
+	/// @date	2025-12-26
+	/// @return	大气阻力面积
 	//********************************************************************
 	double GetSRPArea();
 
 	//********************************************************************
 	/// 设置三体摄动 天体使用情况
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strCBName          三体摄动 三体名称
-	/// @Param	bUseGravity   三体摄动 天体使用情况
-	/// @Return				
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strCBName          三体摄动 三体名称
+	/// @param[in]	bUseGravity   三体摄动 天体使用情况
 	//********************************************************************
 	void SetUseTBGravity(std::string strCBName, bool bUseGravity);
 	//********************************************************************
 	/// 获得三体摄动 天体使用情况
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strCBName          三体摄动 三体名称
-	/// @Return	三体摄动 天体使用情况
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strCBName          三体摄动 三体名称
+	/// @return	三体摄动 天体使用情况
 	//********************************************************************
 	bool GetUseTBGravity(std::string strCBName);
 
 	//********************************************************************
 	/// 设置三体摄动类型
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strCBName          三体摄动 三体名称
-	/// @Param	nGravType   三体摄动类型
-	/// @Return				
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strCBName          三体摄动 三体名称
+	/// @param[in]	nGravType   三体摄动类型
 	//********************************************************************
 	void SetTBGravType(std::string strCBName, int nGravType);
 	//********************************************************************
 	/// 获得三体摄动类型
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strCBName          三体摄动 三体名称
-	/// @Return	三体摄动类型
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strCBName          三体摄动 三体名称
+	/// @return	三体摄动类型
 	//********************************************************************
 	int GetTBGravType(std::string strCBName);
 
 	//********************************************************************
 	/// 设置三体摄动模式
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strCBName          三体摄动 三体名称
-	/// @Param	strGravModel   三体摄动模式
-	/// @Return				
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strCBName          三体摄动 三体名称
+	/// @param[in]	strGravModel   三体摄动模式
 	//********************************************************************
 	void SetTBGravModel(std::string strCBName, std::string strGravModel);
 	//********************************************************************
 	/// 获得三体摄动类型
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strCBName          三体摄动 三体名称
-	/// @Return	三体摄动类型
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strCBName          三体摄动 三体名称
+	/// @return	三体摄动类型
 	//********************************************************************
 	std::string GetTBGravModel(std::string strCBName);
 
 	//********************************************************************
 	/// 设置三体摄动阶数
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strCBName          三体摄动 三体名称
-	/// @Param	nGravDegree   三体摄动阶数
-	/// @Return				
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strCBName          三体摄动 三体名称
+	/// @param[in]	nGravDegree   三体摄动阶数
 	//********************************************************************
 	void SetTBGravDegree(std::string strCBName, int nGravDegree);
 	//********************************************************************
 	/// 获得三体摄动阶数
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strCBName          三体摄动 三体名称
-	/// @Return	三体摄动阶数
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strCBName          三体摄动 三体名称
+	/// @return	三体摄动阶数
 	//********************************************************************
 	int GetTBGravDegree(std::string strCBName);
 
 	//********************************************************************
 	/// 设置三体摄动次数
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strCBName          三体摄动 三体名称
-	/// @Param	nGravOrder   三体摄动次数
-	/// @Return				
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strCBName          三体摄动 三体名称
+	/// @param[in]	nGravOrder   三体摄动次数
 	//********************************************************************
 	void SetTBGravOrder(std::string strCBName, int nGravOrder);
 	//********************************************************************
 	/// 获得三体摄动次数
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strCBName          三体摄动 三体名称
-	/// @Return	三体摄动次数
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strCBName          三体摄动 三体名称
+	/// @return	三体摄动次数
 	//********************************************************************
 	int GetTBGravOrder(std::string strCBName);
 
 	//********************************************************************
 	/// 设置三体摄动引力常数
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strCBName          三体摄动 三体名称
-	/// @Param	nGravValue   引力常数
-	/// @Return				
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strCBName          三体摄动 三体名称
+	/// @param[in]	nGravValue   引力常数
 	//********************************************************************
 	void SetTBGravValue(std::string strCBName, double nGravValue);
 	//********************************************************************
 	/// 获得三体摄动引力常数
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strCBName          三体摄动 三体名称
-	/// @Return	三体摄动引力常数
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strCBName          三体摄动 三体名称
+	/// @return	三体摄动引力常数
 	//********************************************************************
 	double GetTBGravValue(std::string strCBName);
 

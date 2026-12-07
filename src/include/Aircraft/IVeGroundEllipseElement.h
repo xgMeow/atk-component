@@ -7,6 +7,7 @@ class IVeEllipseDataCollection;
 
 ///
 /// 椭圆设置
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeGroundEllipseElement
 {

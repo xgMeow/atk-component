@@ -8,6 +8,7 @@ class IChGraphics;
 
 ///
 /// 链路
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IChain :public IAtkObject
 {

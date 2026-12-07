@@ -9,6 +9,7 @@ class ICrdnEventIntervalSmartInterval;
 
 ///
 /// 二体预报器
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVePropagatorTwoBody : public IVePropagator
 {

@@ -4,6 +4,7 @@ class CSatellite;
 
 ///
 /// 球坐标水平航迹角
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ISphericalFPAHorizontal : public IFlightPathAngle
 {

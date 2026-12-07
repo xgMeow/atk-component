@@ -6,6 +6,7 @@ class IVeVOControlBox;
 
 ///
 /// 三维抵近控制盒属性
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IVeVORouteProximity
 {

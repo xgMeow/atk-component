@@ -10,6 +10,7 @@ class IVODataDisplayCollection;
 
 ///
 /// 交通工具基类三维属性
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IGreatArcVO :public IClassInfo
 {

@@ -6,6 +6,7 @@ class IVeGfxGroundEllipsesElement;
 
 ///
 /// 椭圆设置集合
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IVeGfxGroundEllipsesCollection
 {

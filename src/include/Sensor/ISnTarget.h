@@ -4,6 +4,7 @@
 
 ///
 /// 目标定向已选对象
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ISnTarget
 {

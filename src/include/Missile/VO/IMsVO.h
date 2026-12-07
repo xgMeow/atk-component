@@ -15,6 +15,7 @@ class IVODataDisplayCollection;
 
 ///
 /// 导弹三维属性
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IMsVO
 {

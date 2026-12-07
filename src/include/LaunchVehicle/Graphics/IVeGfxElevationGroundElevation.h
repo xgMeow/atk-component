@@ -5,6 +5,7 @@ struct CGfxSwath;
 
 ///
 /// 地面仰角 地面仰角包络
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IVeGfxElevationGroundElevation : public IVeGfxElevation
 {

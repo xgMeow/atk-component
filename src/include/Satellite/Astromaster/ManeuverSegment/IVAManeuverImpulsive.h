@@ -6,6 +6,7 @@ class IVAMCSManeuver;
 
 ///
 /// 机动段脉冲
+/// @ingroup by_maneuver
 ///
 class IATKOBJECT_API IVAManeuverImpulsive : public IVAManeuver
 {
@@ -18,18 +19,15 @@ public:
 
 	//********************************************************************
 	/// 设置是否根据推进剂消耗更新质量
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	bUpdateMass true-根据推进剂消耗更新质量
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	bUpdateMass true-根据推进剂消耗更新质量
 	//********************************************************************
 	void SetUpdateMass(bool bUpdateMass);
 	//********************************************************************
 	/// 获得是否根据推进剂消耗更新质量
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
 	//********************************************************************
 	bool GetUpdateMass();
 

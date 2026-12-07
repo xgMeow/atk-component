@@ -4,6 +4,7 @@ struct GfxFOMGraphics;
 
 ///
 /// 分级属性列表元素
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IFmGfxLevelAttributesElement
 {

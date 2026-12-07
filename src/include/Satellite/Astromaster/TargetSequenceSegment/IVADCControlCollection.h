@@ -12,6 +12,7 @@ class IVADCControl;
 
 ///
 /// 属性页控制变量属性
+/// @ingroup by_maneuver
 ///
 class IATKOBJECT_API IVADCControlCollection
 {
@@ -24,12 +25,11 @@ public:
 
 	//********************************************************************
 	/// 获得控制变量属性
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strObjectPath    段名
-	/// @Param	strControlPath   控制变量名称 
-	/// @Return	控制变量指针
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strObjectPath    段名
+	/// @param[in]	strControlPath   控制变量名称 
+	/// @return	控制变量指针
 	//********************************************************************
 	IVADCControl* GetControlByPaths(std::string strObjectPath, std::string strControlPath);
 

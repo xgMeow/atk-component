@@ -5,6 +5,7 @@ class CReceiver;
 
 ///
 /// 链路裕量
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ILinkMargin
 {

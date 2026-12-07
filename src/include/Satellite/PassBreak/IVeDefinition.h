@@ -6,6 +6,7 @@ class IVeBreakAngle;
 
 ///
 /// 轨道圈数定义经纬度
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeDefinition
 {

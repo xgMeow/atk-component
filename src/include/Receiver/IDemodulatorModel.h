@@ -6,6 +6,7 @@
 
 ///
 /// 解调器模型
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IDemodulatorModel :public IClassInfo
 {

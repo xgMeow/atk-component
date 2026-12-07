@@ -10,6 +10,7 @@ struct CObjCommConstr;
 
 ///
 /// 设置约束
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IAccessConstraint :public IClassInfo
 {

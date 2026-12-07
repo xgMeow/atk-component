@@ -3,6 +3,7 @@
 
 ///
 /// STK星历
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVePropagatorStkExternal : public IVePropagator
 {

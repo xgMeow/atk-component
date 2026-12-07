@@ -5,6 +5,7 @@ struct CGfxContourAttri;
 
 ///
 /// 二维范围分级元素
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API ILevelAttribute
 {

@@ -11,6 +11,7 @@ class IFaVO;
 
 ///
 /// 地面站
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IFacility :public IAtkObject
 {

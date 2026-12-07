@@ -15,6 +15,7 @@ class IVODataDisplayCollection;
 
 ///
 /// 三维
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API ISaVO :public IClassInfo
 {

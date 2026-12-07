@@ -4,6 +4,7 @@
 
 ///
 /// 增量：固定远地点距离
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeLaunchControlFixedApogeeAlt : public IVeLaunchControl
 {

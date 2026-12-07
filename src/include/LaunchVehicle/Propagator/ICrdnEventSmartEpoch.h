@@ -6,6 +6,7 @@ class CSatellite;
 
 ///
 /// 坐标历元时间
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ICrdnEventSmartEpoch
 {

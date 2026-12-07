@@ -5,6 +5,7 @@ struct CGfxVeh2D;
 
 ///
 /// 二维轨迹线属性
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IVeGfxLine
 {

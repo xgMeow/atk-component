@@ -5,6 +5,7 @@ class IOrientation;
 
 ///
 /// 瞄准类型：固定指向
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ISnPtTrgtBsightFixed : public ISnPtTrgtBsight
 {

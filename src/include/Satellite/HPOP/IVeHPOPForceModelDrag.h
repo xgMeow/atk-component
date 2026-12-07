@@ -7,6 +7,7 @@ class IVeSolarFluxGeoMag;
 
 ///
 /// 大气阻力摄动
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeHPOPForceModelDrag
 {

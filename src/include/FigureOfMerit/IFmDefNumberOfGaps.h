@@ -4,6 +4,7 @@
 
 ///
 /// 品质因子定义：覆盖间隔次数
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IFmDefNumberOfGaps :public IFmDefCompute
 {

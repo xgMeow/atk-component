@@ -7,6 +7,7 @@ class CAsStateCalc;
 
 ///
 /// 计算量RAAN
+/// @ingroup by_maneuver
 ///
 class IATKOBJECT_API IVAStateCalcRAAN : public IComponentInfo
 {
@@ -19,36 +20,32 @@ public:
 
 	//********************************************************************
 	/// 设置坐标系
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strCBName   坐标系，例:"CentralBody/Earth ICRF" 
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strCSName   坐标系，例:"CentralBody/Earth ICRF" 
 	///										或 "Satellite/Satellite2 J2000"
-	/// @Return	
 	//********************************************************************
 	void SetCoordSystemName(std::string strCSName);
 	//********************************************************************
 	/// 获得坐标系名称
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	坐标系名称
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	坐标系名称
 	//********************************************************************
 	std::string GetCoordSystemName();
 
 	//********************************************************************
 	/// 设置名称相同计算量的类型
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	eElementType   名称相同计算量的类型
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	eElementType   名称相同计算量的类型
 	//********************************************************************
 	void SetElementType(EVACalcObjectElem eElementType);
 	//********************************************************************
 	/// 获得名称相同计算量的类型
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	名称相同计算量的类型
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	名称相同计算量的类型
 	//********************************************************************
 	EVACalcObjectElem GetElementType() { return m_ElementType; }
 

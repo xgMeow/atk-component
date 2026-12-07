@@ -6,6 +6,7 @@ class IDirection;
 
 ///
 /// 机动段姿态控制有限推力矢量
+/// @ingroup by_maneuver
 ///
 class IATKOBJECT_API IVAAttitudeControlFiniteThrustVector : public IVAAttitudeControlFinite
 {
@@ -20,18 +21,16 @@ public:
 
 	//********************************************************************
 	/// 设置推力坐标轴
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strThrustAxesName 推理坐标轴名称，例:"Satellite/Satellite1 J2000"
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strThrustAxesName 推理坐标轴名称，例:"Satellite/Satellite1 J2000"
 	//********************************************************************
 	void SetThrustAxesName(std::string strThrustAxesName);
 	//********************************************************************
 	/// 获得推力坐标轴
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	推理坐标轴名称
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	推理坐标轴名称
 	//********************************************************************
 	std::string GetThrustAxesName();
 

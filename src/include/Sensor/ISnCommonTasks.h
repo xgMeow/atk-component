@@ -10,6 +10,7 @@ class CObjManage;
 
 ///
 /// 常用任务
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ISnCommonTasks
 {

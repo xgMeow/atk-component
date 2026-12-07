@@ -5,6 +5,7 @@ struct AsCvFmDefn;
 
 ///
 /// 品质因子有效条件
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IFmSatisfaction
 {

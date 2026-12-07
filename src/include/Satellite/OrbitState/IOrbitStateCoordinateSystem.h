@@ -5,6 +5,7 @@ class ICrdnEventSmartEpoch;
 
 ///
 /// 轨道坐标系统
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IOrbitStateCoordinateSystem
 {

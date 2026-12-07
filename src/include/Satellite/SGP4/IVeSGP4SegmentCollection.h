@@ -7,6 +7,7 @@ class IVeSGP4Segment;
 
 ///
 /// SGP4段集合
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeSGP4SegmentCollection
 {
@@ -21,7 +22,6 @@ public:
 	/// 添加SGP4段到集合
 	/// @author	Dong Min
 	/// @date	2023-11-3
-	/// @return	
 	//********************************************************************
 	IVeSGP4Segment* AddSeg();
 

@@ -6,6 +6,7 @@ class ISatellite;
 
 ///
 /// stk星历数据
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVePropagatorStkFile : public IVePropagator
 {

@@ -10,6 +10,7 @@ class IAtkObjectRoot;
 
 ///
 /// 对象集合
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IAtkObjectCollection
 {

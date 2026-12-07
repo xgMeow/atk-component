@@ -6,6 +6,7 @@ class CSensor;
 
 ///
 /// 指向：外部文件
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ISnPtExternal : public ISnPointing
 {

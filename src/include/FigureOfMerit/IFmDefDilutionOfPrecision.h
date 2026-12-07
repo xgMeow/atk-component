@@ -7,6 +7,7 @@
 
 ///
 /// 品质因子定义：精度衰减因子
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IFmDefDilutionOfPrecision :public IFmDefCompute
 {

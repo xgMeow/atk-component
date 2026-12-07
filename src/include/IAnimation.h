@@ -5,6 +5,7 @@ struct CObjData;
 
 ///
 /// 仿真状态
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IAnimation
 {

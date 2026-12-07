@@ -6,6 +6,7 @@ class ILevelAttribute;
 
 ///
 /// 二维范围分级列表
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API ILevelAttributeCollection
 {
@@ -21,7 +22,6 @@ public:
 	/// @author	Gan Shu Long
 	/// @date	2026-01-08
 	/// @param[in]	dLevelDeg  分级deg
-	/// @return		
 	//********************************************************************
 	ILevelAttribute* AddLevel(double dLevelDeg);
 

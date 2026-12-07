@@ -9,6 +9,7 @@ class IVAMCSSegmentCollection;
 
 ///
 /// 序列段
+/// @ingroup by_maneuver
 ///
 class IATKOBJECT_API IVAMCSSequence : public IVAMCSSegment
 {
@@ -21,26 +22,24 @@ public:
 
 	//********************************************************************
 	/// 设置传递给下一段的状态
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	eSeqStateToPass  传递给下一段的状态
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	eSeqStateToPass  传递给下一段的状态
 	//********************************************************************
 	void SetSequenceStateToPass(EVASequenceStateToPass eSeqStateToPass);
 	//********************************************************************
 	/// 获得传递给下一段的状态
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	传递给下一段的状态
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	传递给下一段的状态
 	//********************************************************************
 	EVASequenceStateToPass GetSequenceStateToPass();
 		
 	//********************************************************************
 	/// 获得段属性
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	段指针
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	段指针
 	//********************************************************************
 	IVAMCSSegmentCollection* GetSegments();
 

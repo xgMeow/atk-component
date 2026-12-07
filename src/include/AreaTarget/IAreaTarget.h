@@ -12,6 +12,7 @@ class CAreaTarget;
 
 ///
 /// 区域目标
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IAreaTarget :public IAtkObject
 {

@@ -6,6 +6,7 @@ class CAsStateCalc;
 
 ///
 /// 计算量BDotR
+/// @ingroup by_maneuver
 ///
 class IATKOBJECT_API IVABDotRCalc : public IComponentInfo
 {
@@ -18,35 +19,31 @@ public:
 
 	//********************************************************************
 	/// 设置中心天体名称
-	/// @Author	Dong Min
-	/// @Date	2025-12-11
-	/// @Input
-	/// @Param	strCBName   中心天体名称，例：Earth，Moon，Mars
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2025-12-11
+	/// @param[in]	strCBName   中心天体名称，例：Earth，Moon，Mars
 	//********************************************************************
 	void SetCentralBodyName(std::string strCBName);
 	//********************************************************************
 	/// 获得中心天体名称
-	/// @Author	Dong Min
-	/// @Date	2025-12-11
-	/// @Return	中心天体名称
+	/// @author	Dong Min
+	/// @date	2025-12-11
+	/// @return	中心天体名称
 	//********************************************************************
 	std::string GetCentralBodyName();
 
 	//********************************************************************
 	/// 设置参考向量
-	/// @Author	Dong Min
-	/// @Date	2025-12-11
-	/// @Input
-	/// @Param	strRefVec   例："Satellite/Satellite2 J2000.X"
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2025-12-11
+	/// @param[in]	strRefVec   例："Satellite/Satellite2 J2000.X"
 	//********************************************************************
 	void SetRefrenceVector(std::string strRefVec);
 	//********************************************************************
 	/// 获得参考向量
-	/// @Author	Dong Min
-	/// @Date	2025-12-11
-	/// @Return	参考向量
+	/// @author	Dong Min
+	/// @date	2025-12-11
+	/// @return	参考向量
 	//********************************************************************
 	std::string GetRefrenceVector();
 

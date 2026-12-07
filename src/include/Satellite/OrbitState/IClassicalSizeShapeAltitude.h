@@ -4,6 +4,7 @@ class CSatellite;
 
 ///
 /// 轨道根数远拱点高度和近拱点高度
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IClassicalSizeShapeAltitude : public IClassicalSizeShape
 {

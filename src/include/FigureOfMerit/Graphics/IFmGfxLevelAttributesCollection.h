@@ -6,6 +6,7 @@ class IFmGfxLevelAttributesElement;
 
 ///
 /// 分级属性列表
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IFmGfxLevelAttributesCollection
 {
@@ -21,7 +22,6 @@ public:
 	/// @author	Gan Shu Long
 	/// @date	2026-05-12
 	/// @param[in]	dLevel  分级deg
-	/// @return		
 	//********************************************************************
 	IFmGfxLevelAttributesElement* AddLevel(double dLevel);
 

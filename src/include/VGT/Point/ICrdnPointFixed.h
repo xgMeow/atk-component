@@ -6,6 +6,7 @@
 
 ///
 /// VGT元素 固定点
+/// @ingroup by_tool
 ///
 class IATKOBJECT_API ICrdnPointFixed :public ICrdnPoint
 {

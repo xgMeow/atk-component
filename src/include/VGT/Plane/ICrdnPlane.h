@@ -5,6 +5,7 @@
 
 ///
 /// VGT元素基类 平面
+/// @ingroup by_tool
 ///
 class IATKOBJECT_API ICrdnPlane :public ICrdn
 {

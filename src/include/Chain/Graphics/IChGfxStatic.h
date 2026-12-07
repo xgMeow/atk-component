@@ -5,6 +5,7 @@ class CChain;
 
 ///
 /// 静态可视化属性
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IChGfxStatic
 {

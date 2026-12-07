@@ -5,6 +5,7 @@ class CAreaTarget;
 
 ///
 /// 二维
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IATGraphics
 {

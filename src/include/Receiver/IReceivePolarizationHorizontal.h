@@ -5,6 +5,7 @@ struct CCRAntenna;
 
 ///
 /// 水平极化
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IReceivePolarizationHorizontal :public IPolarizationHorizontal
 {

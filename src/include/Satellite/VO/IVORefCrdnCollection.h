@@ -12,6 +12,7 @@ class IVORefCrdn;
 
 ///
 /// 三维向量集合
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IVORefCrdnCollection
 {

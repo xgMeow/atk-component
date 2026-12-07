@@ -6,6 +6,7 @@
 
 ///
 /// 接收模型基类
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IReceiverModel :public IClassInfo
 {

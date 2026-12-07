@@ -5,6 +5,7 @@
 
 ///
 /// 品质因子定义：重访时间
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IFmDefRevisitTime :public IFmDefResponseTime
 {

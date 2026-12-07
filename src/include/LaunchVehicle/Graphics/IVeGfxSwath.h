@@ -8,6 +8,7 @@ class IVeGfxElevation;
 
 ///
 /// 刈幅
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IVeGfxSwath :public IClassInfo
 {

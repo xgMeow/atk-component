@@ -8,6 +8,7 @@ class IOrbitState;
 
 ///
 /// 轨道状态
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeInitialState
 {

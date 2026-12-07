@@ -9,6 +9,7 @@ class ICrdnEventIntervalSmartInterval;
 
 ///
 /// J2预报器
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVePropagatorJ2Perturbation : public IVePropagator
 {

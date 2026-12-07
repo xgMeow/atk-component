@@ -7,6 +7,7 @@ class IVePassNumbering;
 
 ///
 /// 轨道圈数
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVePassBreak
 {

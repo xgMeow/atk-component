@@ -7,6 +7,7 @@ class IVeThirdBodyGravityElement;
 
 ///
 /// 三体引力集合
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeThirdBodyGravityCollection
 {

@@ -6,6 +6,7 @@ class IOrientation;
 
 ///
 /// 指向：固定
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ISnPtFixed : public ISnPointing
 {

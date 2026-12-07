@@ -7,6 +7,7 @@ class CAsStateCalc;
 
 ///
 /// 计算量Dec
+/// @ingroup by_maneuver
 ///
 class IATKOBJECT_API IVAStateCalcDec : public IComponentInfo
 {
@@ -19,19 +20,17 @@ public:
 
 	//********************************************************************
 	/// 设置坐标系
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strCBName   坐标系，例:"CentralBody/Earth ICRF" 
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strCSName   坐标系，例:"CentralBody/Earth ICRF" 
 	///										或 "Satellite/Satellite2 J2000"
-	/// @Return	
 	//********************************************************************
 	void SetCoordSystemName(std::string strCSName);
 	//********************************************************************
 	/// 获得坐标系名称
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	坐标系名称
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	坐标系名称
 	//********************************************************************
 	std::string GetCoordSystemName();
 

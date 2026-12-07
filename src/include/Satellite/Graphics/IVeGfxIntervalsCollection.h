@@ -6,6 +6,7 @@ class IVeGfxInterval;
 
 ///
 /// 二维自定义显示集合
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IVeGfxIntervalsCollection
 {

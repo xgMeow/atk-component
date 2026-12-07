@@ -4,6 +4,7 @@ struct CObjData;
 
 ///
 /// 设置大小值的约束
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IAccessCnstrMinMax : public IAccessConstraint
 {

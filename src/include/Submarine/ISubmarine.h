@@ -8,6 +8,7 @@ class ISuVO;
 
 ///
 /// 潜艇
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ISubmarine :public IAtkObject
 {

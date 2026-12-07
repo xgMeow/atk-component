@@ -14,6 +14,7 @@ struct CGfxVehPass;
 
 ///
 /// 二维
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API ISaGraphics
 {

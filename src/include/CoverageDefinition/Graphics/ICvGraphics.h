@@ -4,6 +4,7 @@ class CCoverageDefinition;
 
 ///
 /// 二维
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ICvGraphics
 {

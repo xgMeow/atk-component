@@ -9,6 +9,7 @@ struct CVehAttSegment;
 
 ///
 /// 偏置姿态
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeProfileConstraintOffset : public IVeAttProfile
 {

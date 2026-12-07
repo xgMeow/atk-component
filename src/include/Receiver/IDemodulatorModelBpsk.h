@@ -4,6 +4,7 @@
 
 ///
 /// 解调器模型 BPSK
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IDemodulatorModelBpsk :public IDemodulatorModel
 {

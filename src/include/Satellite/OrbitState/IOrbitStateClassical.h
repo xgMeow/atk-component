@@ -12,6 +12,7 @@ class IClassicalSizeShape;
 
 ///
 /// 预报器轨道根数设置
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IOrbitStateClassical : public IOrbitState
 {

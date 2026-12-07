@@ -6,6 +6,7 @@ struct CCRFilter;
 
 ///
 /// 滤波器 Chebyshev
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IRFFilterModelChebyshev :public IRFFilterModel
 {

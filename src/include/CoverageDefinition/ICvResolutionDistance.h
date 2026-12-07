@@ -5,6 +5,7 @@ class CCoverageDefinition;
 
 ///
 /// 网格定义：距离
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ICvResolutionDistance :public ICvResolution
 {

@@ -5,6 +5,7 @@ class CCoverageDefinition;
 
 ///
 /// 纬度线
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ICvBoundsLatLine :public ICvBounds
 {

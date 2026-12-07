@@ -5,6 +5,7 @@ struct CGfxSwath;
 
 ///
 /// 刈幅半幅宽
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IVeGfxElevationSwathHalfWidth : public IVeGfxElevation
 {

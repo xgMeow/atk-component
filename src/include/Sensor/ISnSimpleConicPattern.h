@@ -4,6 +4,7 @@ class CSensor;
 
 ///
 /// 模式类型：简单圆锥
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ISnSimpleConicPattern : public ISnPattern
 {

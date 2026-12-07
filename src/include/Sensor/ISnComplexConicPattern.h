@@ -4,6 +4,7 @@ class CSensor;
 
 ///
 /// 模式类型：复杂圆锥
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ISnComplexConicPattern : public ISnPattern
 {

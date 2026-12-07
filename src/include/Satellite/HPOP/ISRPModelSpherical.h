@@ -4,6 +4,7 @@ class CSatellite;
 
 ///
 /// 太阳光压
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ISRPModelSpherical : public ISRPModelBase
 {

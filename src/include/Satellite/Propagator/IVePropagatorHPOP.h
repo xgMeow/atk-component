@@ -12,6 +12,7 @@ class ICrdnEventIntervalSmartInterval;
 
 ///
 /// HPOP预报器
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVePropagatorHPOP : public IVePropagator
 {

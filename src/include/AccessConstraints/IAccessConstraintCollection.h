@@ -14,6 +14,7 @@ struct CObjCommConstr;
 
 ///
 /// 约束集合
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IAccessConstraintCollection
 {

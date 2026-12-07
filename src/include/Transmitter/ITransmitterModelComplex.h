@@ -13,6 +13,7 @@ class IRFFilterModel;
 
 ///
 /// 发射器模型：复杂发射器
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ITransmitterModelComplex :public ITransmitterModel
 {

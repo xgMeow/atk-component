@@ -5,6 +5,7 @@ class IVeInertia;
 
 ///
 /// 质量
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeMassProperties
 {

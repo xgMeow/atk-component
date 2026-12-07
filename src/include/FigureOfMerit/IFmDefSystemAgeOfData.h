@@ -5,6 +5,7 @@
 
 ///
 /// 品质因子定义：系统数据时龄
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IFmDefSystemAgeOfData :public IFmDefCompute
 {

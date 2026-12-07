@@ -4,6 +4,7 @@
 
 ///
 /// 品质因子定义：访问次数
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IFmDefNumOfAccesses :public IFmDefCompute
 {

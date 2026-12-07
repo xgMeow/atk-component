@@ -5,6 +5,7 @@ struct CVehEllipseSet;
 
 ///
 /// 二维地面椭圆设置元素
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IVeGfxGroundEllipsesElement
 {

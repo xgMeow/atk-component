@@ -4,6 +4,7 @@ struct CGfxModel;
 
 ///
 /// 标签偏移量
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IVOOffsetLabel
 {

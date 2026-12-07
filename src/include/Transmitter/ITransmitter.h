@@ -7,6 +7,7 @@ class CTransmitter;
 
 ///
 /// 发射器
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ITransmitter :public IAtkObject
 {

@@ -6,6 +6,7 @@ struct CCRFilter;
 
 ///
 /// 滤波器 Butterworth
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IRFFilterModelButterworth :public IRFFilterModel
 {

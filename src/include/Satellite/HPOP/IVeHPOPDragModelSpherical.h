@@ -4,6 +4,7 @@ class CSatellite;
 
 ///
 /// 大气阻力摄动
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeHPOPDragModelSpherical : public IVeHPOPDragModel
 {

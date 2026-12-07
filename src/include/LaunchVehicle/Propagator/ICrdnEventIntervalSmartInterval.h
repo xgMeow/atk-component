@@ -7,6 +7,7 @@ struct CObjData;
 
 ///
 /// 历元间隔
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ICrdnEventIntervalSmartInterval
 {

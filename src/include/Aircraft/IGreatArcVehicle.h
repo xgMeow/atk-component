@@ -9,6 +9,7 @@ class IVeGroundEllipsesCollection;
 
 ///
 /// 交通工具基类
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IGreatArcVehicle :public IClassInfo
 {

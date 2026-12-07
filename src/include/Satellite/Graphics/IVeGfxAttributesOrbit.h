@@ -4,6 +4,7 @@ struct CGfxVeh2D;
 
 ///
 /// 二维显示轨迹属性
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IVeGfxAttributesOrbit : public IVeGfxAttributesBasic
 {

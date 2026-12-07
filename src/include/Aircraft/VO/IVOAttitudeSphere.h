@@ -6,6 +6,7 @@ class IPlanetProjectionCollection;
 
 ///
 /// 三维姿态球
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IVOAttitudeSphere
 {

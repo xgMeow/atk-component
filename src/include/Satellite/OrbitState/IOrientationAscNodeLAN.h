@@ -4,6 +4,7 @@ class CSatellite;
 
 ///
 /// 轨道根数LAN
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IOrientationAscNodeLAN : public IOrientationAscNode
 {

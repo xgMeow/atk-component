@@ -6,6 +6,7 @@ class ISatellite;
 
 ///
 /// 地球引力
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeHPOPCentralBodyGravity
 {

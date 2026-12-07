@@ -5,6 +5,7 @@
 
 ///
 /// VGT元素基类 向量
+/// @ingroup by_tool
 ///
 class IATKOBJECT_API ICrdnVector :public ICrdn
 {

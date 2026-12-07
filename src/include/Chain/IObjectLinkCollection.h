@@ -9,6 +9,7 @@ class IAtkObject;
 
 ///
 /// 链路对象列表
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IObjectLinkCollection
 {

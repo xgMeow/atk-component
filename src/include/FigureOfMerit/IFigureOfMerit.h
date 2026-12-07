@@ -11,6 +11,7 @@ class IFmGraphics;
 
 ///
 /// 品质因子
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IFigureOfMerit :public IAtkObject
 {

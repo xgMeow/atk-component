@@ -4,6 +4,7 @@
 
 ///
 /// 频率转换方法集合
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ITransferFunctionPolynomialCollection
 {

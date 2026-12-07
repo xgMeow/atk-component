@@ -6,6 +6,7 @@ struct CCRFilter;
 
 ///
 /// 滤波器 RaisedCosine
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IRFFilterModelRaisedCosine :public IRFFilterModel
 {

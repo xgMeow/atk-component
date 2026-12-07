@@ -5,6 +5,7 @@
 
 ///
 /// 品质因子定义：系统响应时间
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IFmDefSystemResponseTime :public IFmDefCompute
 {

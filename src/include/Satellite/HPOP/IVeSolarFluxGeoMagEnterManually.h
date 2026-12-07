@@ -4,6 +4,7 @@ class CSatellite;
 
 ///
 /// 太阳辐射通量/地磁指数设置
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeSolarFluxGeoMagEnterManually : public IVeSolarFluxGeoMag
 {

@@ -8,6 +8,7 @@ class IStGraphics;
 
 ///
 /// 恒星
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IStar :public IAtkObject
 {

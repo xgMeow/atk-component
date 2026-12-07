@@ -5,6 +5,7 @@ class CCoverageDefinition;
 
 ///
 /// 网格定义：面积
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ICvResolutionArea :public ICvResolution
 {

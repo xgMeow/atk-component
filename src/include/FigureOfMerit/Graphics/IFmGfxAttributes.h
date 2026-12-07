@@ -6,6 +6,7 @@ class IFmGfxContours;
 
 ///
 /// 二维视图 静态
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IFmGfxAttributes :public IClassInfo
 {

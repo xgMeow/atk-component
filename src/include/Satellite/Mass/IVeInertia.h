@@ -4,6 +4,7 @@ class CSatellite;
 
 ///
 /// 转动惯量
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeInertia
 {

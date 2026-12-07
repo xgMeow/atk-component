@@ -6,6 +6,7 @@ struct CObjData;
 
 ///
 /// 姿态属性
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeAttProfile : public IClassInfo
 {

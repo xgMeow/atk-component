@@ -8,6 +8,7 @@ class IFmDefinition;
 
 ///
 /// 覆盖性品质因子
+/// @ingroup by_tool
 ///
 class IATKOBJECT_API IObjectCoverageFOM
 {

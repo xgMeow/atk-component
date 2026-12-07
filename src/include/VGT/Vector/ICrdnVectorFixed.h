@@ -5,6 +5,7 @@
 
 ///
 /// VGT元素 固定向量
+/// @ingroup by_tool
 ///
 class IATKOBJECT_API ICrdnVectorFixed :public ICrdnVector
 {

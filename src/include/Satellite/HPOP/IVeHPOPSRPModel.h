@@ -6,6 +6,7 @@ class ISRPModelBase;
 
 ///
 /// 太阳光压模型
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeHPOPSRPModel
 {

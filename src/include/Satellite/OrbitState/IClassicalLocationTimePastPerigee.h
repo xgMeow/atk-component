@@ -4,6 +4,7 @@ class CSatellite;
 
 ///
 /// 轨道根数过近地点时间
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IClassicalLocationTimePastPerigee : public IClassicalLocation
 {

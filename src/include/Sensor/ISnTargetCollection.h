@@ -9,6 +9,7 @@ class ISnTarget;
 
 ///
 /// 目标定向已选对象列表
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ISnTargetCollection
 {

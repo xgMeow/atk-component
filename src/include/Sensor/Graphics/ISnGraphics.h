@@ -7,6 +7,7 @@ class ISnProjection;
 
 ///
 /// 传感器二维
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API ISnGraphics
 {

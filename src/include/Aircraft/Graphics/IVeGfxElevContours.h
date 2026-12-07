@@ -5,6 +5,7 @@ class IVeGfxElevationsCollection;
 
 ///
 /// 二维等高线
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IVeGfxElevContours
 {

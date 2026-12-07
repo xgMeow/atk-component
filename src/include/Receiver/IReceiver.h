@@ -9,6 +9,7 @@ class CReceiver;
 
 ///
 /// 接收器
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IReceiver :public IAtkObject
 {

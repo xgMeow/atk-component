@@ -5,6 +5,7 @@ struct CCRAntenna;
 
 ///
 /// 左旋圆极化
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IReceivePolarizationLHC :public IPolarizationLHC
 {

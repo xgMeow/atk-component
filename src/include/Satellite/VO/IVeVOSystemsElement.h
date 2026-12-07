@@ -5,6 +5,7 @@ struct CGfxOrbitSystem;
 
 ///
 /// 相对轨迹属性
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IVeVOSystemsElement : public IVeVOSystemsElementBase
 {

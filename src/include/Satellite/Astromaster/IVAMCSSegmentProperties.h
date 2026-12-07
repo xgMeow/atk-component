@@ -6,6 +6,7 @@ class CObjManage;
 
 ///
 /// 段属性
+/// @ingroup by_maneuver
 ///
 class IATKOBJECT_API IVAMCSSegmentProperties
 {
@@ -18,18 +19,16 @@ public:
 
 	//********************************************************************
 	/// 设置段使用的坐标系
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strDisplayCS   坐标系名称
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strDisplayCS   坐标系名称
 	//********************************************************************
 	void SetDisplayCoordinateSystem(std::string strDisplayCS);
 	//********************************************************************
 	/// 获得段使用的坐标系
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	坐标系
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	坐标系
 	//********************************************************************
 	std::string GetDisplayCoordinateSystem();
 

@@ -10,6 +10,7 @@ class CCatSimulation;
 
 ///
 /// 接近分析高级设置
+/// @ingroup by_tool
 ///
 class IATKOBJECT_API ICATAdvance
 {

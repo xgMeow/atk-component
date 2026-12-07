@@ -5,6 +5,7 @@ class CSensor;
 
 ///
 /// 投影距离
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API ISnProjConstantAlt : public IDisplayDistance
 {

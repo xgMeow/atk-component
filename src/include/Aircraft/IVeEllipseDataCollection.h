@@ -6,6 +6,7 @@ class IVeEllipseDataElement;
 
 ///
 /// 椭圆数据集合
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeEllipseDataCollection
 {

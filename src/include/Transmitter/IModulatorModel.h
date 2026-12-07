@@ -7,6 +7,7 @@ class CTransmitter;
 
 ///
 /// 调制器：基类
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IModulatorModel :public IClassInfo
 {

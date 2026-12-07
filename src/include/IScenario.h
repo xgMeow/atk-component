@@ -5,6 +5,7 @@ class ICObjectFunction;
 
 ///
 /// 场景对象
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IScenario :public IAtkObject
 {
@@ -55,10 +56,10 @@ public:
 	std::string GetStopTime();
 
 	//********************************************************************
-	/// 获取仿真步长
-	/// @author	Dong Min
-	/// @date	2023-11-3
-	/// @note 取值：结束时间
+	// 获取仿真步长
+	// @author	Dong Min
+	// @date	2023-11-3
+	// @return	结束时间
 	//********************************************************************
 	//double GetStepSize();
 

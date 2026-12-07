@@ -8,6 +8,7 @@ class IVAStoppingConditionCollection;
 
 ///
 /// 预报段
+/// @ingroup by_maneuver
 ///
 class IATKOBJECT_API IVAMCSPropagate : public IVAMCSSegment
 {
@@ -20,18 +21,16 @@ public:
 
 	//********************************************************************
 	/// 设置最大预报时间
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	dMaxPropTime   最大预报时间
-	/// @Return				
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	dMaxPropTime   最大预报时间
 	//********************************************************************
 	void SetMaxPropagationTime(double dMaxPropTime);
 	//********************************************************************
 	/// 获得最大预报时间
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	最大预报时间
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	最大预报时间
 	//********************************************************************
 	double GetMaxPropagationTime();
 
@@ -54,17 +53,17 @@ public:
 
 	//********************************************************************
 	/// 获得停止条件属性
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	停止条件指针
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	停止条件指针
 	//********************************************************************
 	IVAStoppingConditionCollection* GetStoppingConditions();
 
 	//********************************************************************
 	/// 获得轨道预报属性
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	轨道预报属性指针
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	轨道预报属性指针
 	//********************************************************************
 	IVAPropagator* GetPropagator();
 

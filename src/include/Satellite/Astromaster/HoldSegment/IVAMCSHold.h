@@ -7,6 +7,7 @@ class IVAStoppingConditionCollection;
 
 ///
 /// 保持段
+/// @ingroup by_maneuver
 ///
 class IATKOBJECT_API IVAMCSHold : public IVAMCSSegment
 {
@@ -19,61 +20,55 @@ public:
 
 	//********************************************************************
 	/// 设置步长
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	dStepSize  步长，默认单位Sec
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	dStepSize  步长，默认单位Sec
 	//********************************************************************
 	void SetStepSize(double dStepSize);
 	//********************************************************************
 	/// 获得步长
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	步长，默认单位Sec
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	步长，默认单位Sec
 	//********************************************************************
 	double GetStepSize();
 
 	//********************************************************************
 	/// 设置最大预报时间
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	dPropTime  预报时间，默认单位Sec
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	dPropTime  预报时间，默认单位Sec
 	//********************************************************************
 	void SetMaxPropagationTime(double dPropTime);
 	//********************************************************************
 	/// 获得最大预报时间
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	预报时间，默认单位Sec
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	预报时间，默认单位Sec
 	//********************************************************************
 	double GetMaxPropagationTime();
 
 	//********************************************************************
 	/// 设置保持段坐标系名称
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strHoldFrameName  保持段坐标系名称，例:"CentralBody/Earth ICRF" 
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strHoldFrameName  保持段坐标系名称，例:"CentralBody/Earth ICRF" 
 	///										或 "Satellite/Satellite2 J2000"
-	/// @Return	
 	//********************************************************************
 	void SetHoldFrameName(std::string strHoldFrameName);
 	//********************************************************************
 	/// 获得保持段坐标系名称
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	保持段坐标系名称
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	保持段坐标系名称
 	//********************************************************************
 	std::string GetHoldFrameName();
 
 	//********************************************************************
 	/// 获得停止条件属性
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	停止条件指针
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	停止条件指针
 	//********************************************************************
 	IVAStoppingConditionCollection* GetStoppingConditions();
 

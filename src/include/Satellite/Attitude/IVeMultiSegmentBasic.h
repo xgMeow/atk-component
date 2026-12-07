@@ -7,6 +7,7 @@ struct CVehAttSegment;
 
 ///
 /// 单段姿态列表
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeMultiSegmentBasic
 {

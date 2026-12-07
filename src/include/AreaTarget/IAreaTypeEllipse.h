@@ -5,6 +5,7 @@ struct AsTAtEllipse;
 
 ///
 /// 区域椭圆
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IAreaTypeEllipse :public IAreaTypeData
 {

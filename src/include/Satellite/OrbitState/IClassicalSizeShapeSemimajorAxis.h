@@ -5,6 +5,7 @@ class CSatellite;
 
 ///
 /// 轨道根数半长轴和偏心率
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IClassicalSizeShapeSemimajorAxis : public IClassicalSizeShape
 {

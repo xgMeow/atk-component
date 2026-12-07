@@ -5,6 +5,7 @@ class IGfxRangeContours;
 
 ///
 /// 二维
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IFaGraphics
 {
@@ -64,18 +65,18 @@ public:
 	int GetColor();
 
 	//********************************************************************
-	/// 设置二维显示标识类型
-	/// @author	Gan Shu Long
-	/// @date	2024-05-21
-	/// @note 参数 strMakStyle：标识类型
+	// 设置二维显示标识类型
+	// @author	Gan Shu Long
+	// @date	2024-05-21
+	// @param[in]	strMakStyle  标识类型
 	//********************************************************************
 	//void SetMarkerStyle(std::string strMakStyle);
 
 	//********************************************************************
-	/// 获得二维显示标识类型
-	/// @author	Gan Shu Long
-	/// @date	2024-05-21
-	/// @note 取值：标识类型
+	// 获得二维显示标识类型
+	// @author	Gan Shu Long
+	// @date	2024-05-21
+	// @return 标识类型
 	//********************************************************************
 	//std::string GetMarkerStyle() { return m_MarkerStyle; }
 

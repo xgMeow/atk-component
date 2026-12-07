@@ -12,6 +12,7 @@ class IRFFilterModel;
 
 ///
 /// 转发发射器：复杂转发器
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IReTransmitterModelComplex :public IReTransmitterModel
 {

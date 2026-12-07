@@ -11,6 +11,7 @@ class ICROrientation;
 
 ///
 /// 天线控制
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IAntennaControl :public IClassInfo
 {

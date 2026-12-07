@@ -8,6 +8,7 @@ class IAcVO;
 
 ///
 /// 飞机
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IAircraft :public IAtkObject
 {

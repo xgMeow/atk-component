@@ -4,6 +4,7 @@ class CSensor;
 
 ///
 /// 模式类型：SAR
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ISnSARPattern : public ISnPattern
 {

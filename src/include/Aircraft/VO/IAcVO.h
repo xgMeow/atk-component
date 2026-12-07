@@ -7,6 +7,7 @@ class IVeVOElevContours;
 
 ///
 /// 飞机三维属性
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IAcVO :public IGreatArcVO
 {

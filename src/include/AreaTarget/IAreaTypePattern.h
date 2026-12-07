@@ -4,6 +4,7 @@ class CLatLonAlt;
 
 ///
 /// 区域边界坐标
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IAreaTypePattern
 {

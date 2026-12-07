@@ -6,6 +6,7 @@ class IVeMultiSegmentBasic;
 
 ///
 /// 多段姿态类型
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeOrbitAttitudeMultiSegment : public IVeAttitudeStandard
 {

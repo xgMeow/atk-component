@@ -15,6 +15,7 @@ class IVODataDisplayCollection;
 
 ///
 /// 火箭三维属性
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API ILvVO
 {

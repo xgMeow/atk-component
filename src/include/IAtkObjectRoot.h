@@ -12,6 +12,7 @@ class IAtkObjectCoverage;
 
 ///
 /// 根对象
+/// @ingroup by_object
 ///
 class IATKOBJECT_API  IAtkObjectRoot :public IAtkObject
 {
@@ -86,15 +87,15 @@ public:
 	std::string OutputDataReport(IAtkObject* pIAtkObject, std::string strStyle, const std::string& strStartUTC, const std::string& strStopUTC, std::string fileNamePrefix = "");
 
         //********************************************************************
-	/// 输出数据报告
-	/// @author	Gan Shu Long
-	/// @date	2023-12-11
-	/// @note 参数 pIAtkObject：对象指针
-	/// @note 参数 strStartUTC：开始时间
-	/// @note 参数 strStopUTC：结束时间
-	/// @note 参数 pos：报告位置
-	/// @note 参数 vel：报告速度
-	/// @note 取值：返回数据是否成功
+	// 输出数据报告
+	// @author	Gan Shu Long
+	// @date	2023-12-11
+	// @param[in] 	pIAtkObject  对象指针
+	// @param[in] 	strStartUTC  开始时间
+	// @param[in] 	strStopUTC   结束时间
+	// @param[in] 	pos          报告位置
+	// @param[in] 	vel          报告速度
+	// @return	返回数据是否成功
 	//********************************************************************
 	//bool OutputJ2000Report(IAtkObject* pIAtkObject, std::vector<std::string>& dateTime, std::vector<std::vector<double>>& pos, std::vector<std::vector<double>>& vel);
 
@@ -145,7 +146,6 @@ public:
 	/// 通过路径得到当前对象
 	/// @author	Dong Min
 	/// @date	2023-11-3
-	/// @note 参数 strTruncPath：截断路径，例："Satellite/Satelite1"
 	/// @return	对象属性
 	//********************************************************************
 	IScenario* GetCurrentScenario();

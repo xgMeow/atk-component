@@ -6,6 +6,7 @@ class IOrientationAscNode;
 
 ///
 /// 轨道根数方向参数
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IClassicalOrientation
 {

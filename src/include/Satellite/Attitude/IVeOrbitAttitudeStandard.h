@@ -5,6 +5,7 @@ class IVeStandardBasic;
 
 ///
 /// 标准姿态类型
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeOrbitAttitudeStandard : public IVeAttitudeStandard
 {

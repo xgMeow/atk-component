@@ -11,6 +11,7 @@ class IRFFilterModel;
 
 ///
 /// 简单接收模型
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IReceiverModelSimple :public IReceiverModel
 {

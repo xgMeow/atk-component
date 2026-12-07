@@ -13,6 +13,7 @@ class IMnvPODDataBaseDetection;
 
 ///
 /// 机动分析
+/// @ingroup by_tool
 ///
 class IATKOBJECT_API IManeuverDetection
 {

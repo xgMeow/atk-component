@@ -14,6 +14,7 @@ class ICrdnVectorGroup;
 
 ///
 /// VGT集合
+/// @ingroup by_tool
 ///
 class IATKOBJECT_API ICrdnProvider
 {

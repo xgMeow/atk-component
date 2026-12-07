@@ -6,6 +6,7 @@ class IPlanet;
 
 ///
 /// 公共任务
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IPlCommonTasks
 {

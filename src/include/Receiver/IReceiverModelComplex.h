@@ -14,6 +14,7 @@ class IRFFilterModel;
 
 ///
 /// 复杂接收模型
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IReceiverModelComplex :public IReceiverModel
 {

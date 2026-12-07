@@ -12,6 +12,7 @@ struct CTleElem;
 
 ///
 /// 星座设计
+/// @ingroup by_tool
 ///
 class IATKOBJECT_API IConstellDesign
 {
@@ -36,7 +37,6 @@ public:
 	/// @param[in]	numSatsPerPlane  面卫星数
 	/// @param[in]	interPlaneSpacing  相位因子
 	/// @param[in]	raanSpread  RAAN分布范围
-	/// @return	
 	//********************************************************************
 	std::vector<ISatellite*> ConstellDesignWalkerDelta(double sMajAx, double ecc, double inc, double raan, double argPeri, double trueAnomaly, int numPlanes, int numSatsPerPlane, int interPlaneSpacing, double raanSpread);
 
@@ -49,7 +49,6 @@ public:
 	/// @param[in]	numSatsPerPlane  面卫星数
 	/// @param[in]	interPlaneSpacing  相位因子
 	/// @param[in]	raanSpread  RAAN分布范围
-	/// @return	
 	//********************************************************************
 	std::vector<ISatellite*> ConstellDesignWalkerDeltaBySeed(std::string seedSatPath, int numPlanes, int numSatsPerPlane, int interPlaneSpacing, double raanSpread);
 
@@ -67,7 +66,6 @@ public:
 	/// @param[in]	numSatsPerPlane  面卫星数
 	/// @param[in]	trueAnomalyPhasing  相邻平面真近点角增量
 	/// @param[in]	raanIncrement  相邻平面RAAN差值
-	/// @return	
 	//********************************************************************
 	std::vector<ISatellite*> ConstellDesignWalkerCustom(double sMajAx, double ecc, double inc, double raan, double argPeri, double trueAnomaly, int numPlanes, int numSatsPerPlane, double trueAnomalyPhasing, double raanIncrement);
 
@@ -80,7 +78,6 @@ public:
 	/// @param[in]	numSatsPerPlane  面卫星数
 	/// @param[in]	trueAnomalyPhasing  相邻平面真近点角增量
 	/// @param[in]	raanIncrement  相邻平面RAAN差值
-	/// @return	
 	//********************************************************************
 	std::vector<ISatellite*> ConstellDesignWalkerCustomBySeed(std::string seedSatPath, int numPlanes, int numSatsPerPlane, double trueAnomalyPhasing, double raanIncrement);
 
@@ -97,7 +94,6 @@ public:
 	/// @param[in]	numPlanes  轨道面个数
 	/// @param[in]	numSatsPerPlane  面卫星数
 	/// @param[in]	molecule  协因子分子
-	/// @return	
 	//********************************************************************
 	std::vector<ISatellite*> ConstellDesignRosette(double sMajAx, double ecc, double inc, double raan, double argPeri, double trueAnomaly, int numPlanes, int numSatsPerPlane, int molecule);
 
@@ -109,7 +105,6 @@ public:
 	/// @param[in]	numPlanes  轨道面个数
 	/// @param[in]	numSatsPerPlane  面卫星数
 	/// @param[in]	molecule  协因子分子
-	/// @return	
 	//********************************************************************
 	std::vector<ISatellite*> ConstellDesignRosetteBySeed(std::string seedSatPath, int numPlanes, int numSatsPerPlane, int molecule);
 
@@ -129,7 +124,6 @@ public:
 	/// @param[in]	interPlaneSpacing  相邻平面相位因子
 	/// @param[in]	numSats  总卫星数
 	/// @param[in]	raanSpread  分布范围
-	/// @return	
 	//********************************************************************
 	std::vector<ISatellite*> ConstellDesignFlower(double sMajAx, double ecc, double inc, double raan, double argPeri, double trueAnomaly, int returnCircle, int returnDay, int phaseDensity, int interPlaneSpacing, int numSats, double raanSpread);
 
@@ -144,7 +138,6 @@ public:
 	/// @param[in]	interPlaneSpacing  相邻平面相位因子
 	/// @param[in]	numSats  总卫星数
 	/// @param[in]	raanSpread  分布范围
-	/// @return	
 	//********************************************************************
 	std::vector<ISatellite*> ConstellDesignFlowerBySeed(std::string seedSatPath, int returnCircle, int returnDay, int phaseDensity, int interPlaneSpacing, int numSats, double raanSpread);
 
@@ -162,7 +155,6 @@ public:
 	/// @param[in]	returnDay  回归天数
 	/// @param[in]	numSats  总卫星数
 	/// @param[in]	raanIncrement  升交点赤经差
-	/// @return	
 	//********************************************************************
 	std::vector<ISatellite*> ConstellDesignNonSymFlower(double sMajAx, double ecc, double inc, double raan, double argPeri, double trueAnomaly, int returnCircle, int returnDay, int numSats, double raanIncrement);
 
@@ -175,7 +167,6 @@ public:
 	/// @param[in]	returnDay  回归天数
 	/// @param[in]	numSats  总卫星数
 	/// @param[in]	raanIncrement  升交点赤经差
-	/// @return	
 	//********************************************************************
 	std::vector<ISatellite*> ConstellDesignNonSymFlowerBySeed(std::string seedSatPath, int returnCircle, int returnDay, int numSats, double raanIncrement);
 

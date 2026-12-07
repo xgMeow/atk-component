@@ -6,6 +6,7 @@ class IVeVORouteProximity;
 
 ///
 /// 潜艇三维属性
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API ISuVO :public IGreatArcVO
 {

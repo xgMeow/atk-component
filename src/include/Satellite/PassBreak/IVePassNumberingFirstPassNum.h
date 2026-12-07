@@ -4,6 +4,7 @@ class CSatellite;
 
 ///
 /// 初始圈数
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVePassNumberingFirstPassNum : public IVePassNumbering
 {

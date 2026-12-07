@@ -10,6 +10,7 @@ class IVeLaunchControl;
 
 ///
 /// 位置落点
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeImpactLocationPoint : public IVeImpactLocation
 {

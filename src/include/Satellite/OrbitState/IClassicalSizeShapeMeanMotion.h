@@ -4,6 +4,7 @@ class CSatellite;
 
 ///
 /// 轨道根数平均运动和偏心率
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IClassicalSizeShapeMeanMotion : public IClassicalSizeShape
 {

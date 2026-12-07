@@ -7,6 +7,7 @@ struct CObjData;
 
 ///
 /// 路径列表
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeWaypointsCollection
 {
@@ -54,7 +55,7 @@ public:
 	/// 使用指定索引从集合中删除元素
 	/// @author	Gan Shu Long
 	/// @date	2023-11-27
-	/// @param[in]	index
+	/// @param[in]	index 删除索引
 	//********************************************************************
 	void RemoveAt(int index);
 

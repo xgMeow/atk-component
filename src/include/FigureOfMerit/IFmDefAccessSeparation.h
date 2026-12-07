@@ -5,6 +5,7 @@ class IFmDefDataMinMax;
 
 ///
 /// 品质因子定义：访问间隔
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IFmDefAccessSeparation :public IFmDefinition
 {

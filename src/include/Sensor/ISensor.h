@@ -16,6 +16,7 @@ class ISnVO;
 
 ///
 /// 传感器
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ISensor :public IAtkObject
 {

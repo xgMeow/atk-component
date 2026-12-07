@@ -4,6 +4,7 @@ class CSatellite;
 
 ///
 /// 轨道圈数定义纬度
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeBreakAngleBreakByLatitude : public IVeBreakAngle
 {
@@ -36,6 +37,7 @@ private:
 
 ///
 /// 轨道圈数定义经度
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeBreakAngleBreakByLongitude : public IVeBreakAngle
 {

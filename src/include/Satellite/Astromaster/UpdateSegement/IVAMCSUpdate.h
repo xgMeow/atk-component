@@ -7,6 +7,7 @@ class CMCSUpdate;
 
 ///
 /// 基本属性
+/// @ingroup by_maneuver
 ///
 class IATKOBJECT_API IVAMCSUpdate : public IVAMCSSegment
 {
@@ -19,93 +20,80 @@ public:
 
 	//********************************************************************
 	/// 移除控制变量
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	eParam  控制变量属性  
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	eParam  控制变量属性  
 	//********************************************************************
 	void DisableControlParameter(EVAControlUpdate eParam);
 
 	//********************************************************************
 	/// 添加控制变量
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	eParam  控制变量属性  
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	eParam  控制变量属性  
 	//********************************************************************
 	void EnableControlParameter(EVAControlUpdate eParam);
 
 	//********************************************************************
 	/// 获得属性操作类型
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	eParameterType  属性类型  
-	/// @Return	属性操作类型
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	eParameterType  属性类型  
+	/// @return	属性操作类型
 	//********************************************************************
 	EVAUpdateAction GetAction(EVAUpdateParam eParameterType);
 
 	//********************************************************************
 	/// 获得属性值
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	eParameterType  属性类型  
-	/// @Return	属性值
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	eParameterType  属性类型  
+	/// @return	属性值
 	//********************************************************************
 	double GetValue(EVAUpdateParam eParameterType);
 
 	//********************************************************************
 	/// 查看控制变量是否添加
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	eParam  控制变量属性  
-	/// @Return	true-控制变量已添加
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	eParam  控制变量属性  
+	/// @return	true-控制变量已添加
 	//********************************************************************
 	bool IsControlParameterEnabled(EVAControlUpdate eParam);
 
 	//********************************************************************
 	/// 设置属性操作类型
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	eParameterName  属性类型  
-	/// @Param	eActionType     属性操作类型  
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	eParameterName  属性类型  
+	/// @param[in]	eActionType     属性操作类型  
 	//********************************************************************
 	void SetAction(EVAUpdateParam eParameterName, EVAUpdateAction eActionType);
 
 	//********************************************************************
 	/// 设置属性操作类型和属性值
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	eParameterName  属性类型  
-	/// @Param	eActionType     属性操作类型    
-	/// @Param	dValue          属性值 
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	eParameterType  属性类型  
+	/// @param[in]	eActionType     属性操作类型    
+	/// @param[in]	dValue          属性值 
 	//********************************************************************
 	void SetActionAndValue(EVAUpdateParam eParameterType, EVAUpdateAction eActionType, double dValue);
 
 	//********************************************************************
 	/// 设置属性值
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	eParameterName  属性类型     
-	/// @Param	dValue          属性值  
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	eParameterName  属性类型     
+	/// @param[in]	dValue          属性值  
 	//********************************************************************
 	void SetValue(EVAUpdateParam eParameterName, double dValue);
 
 	//********************************************************************
 	/// 获得控制变量是否可得
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	控制变量是否可得
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	控制变量是否可得
 	//********************************************************************
 	bool GetControlParametersAvailable();
 

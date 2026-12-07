@@ -6,6 +6,7 @@ class IFmSatisfaction;
 
 ///
 /// 品质因子定义
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IFmDefinition :public IClassInfo
 {

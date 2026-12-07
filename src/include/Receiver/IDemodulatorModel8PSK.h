@@ -4,6 +4,7 @@
 
 ///
 /// 解调器模型 8PSK
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IDemodulatorModel8PSK :public IDemodulatorModel
 {

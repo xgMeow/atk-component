@@ -11,6 +11,7 @@ class IFlightPathAngle;
 
 ///
 /// 预报器球坐标设置
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IOrbitStateSpherical : public IOrbitState
 {

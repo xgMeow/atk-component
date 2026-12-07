@@ -8,6 +8,7 @@ class CAsStateCalc;
 
 ///
 /// 计算量PosVelDifferenceOtherSegment
+/// @ingroup by_maneuver
 ///
 class IATKOBJECT_API IVAStateCalcPosVelDifferenceOtherSegment : public IComponentInfo
 {
@@ -21,35 +22,31 @@ public:
 
 	//********************************************************************
 	/// 设置段对象
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strOtherSegmentName   段对象名称，例：Target_Sequence.Maneuver
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strOtherSegmentName   段对象名称，例：Target_Sequence.Maneuver
 	//********************************************************************
 	void SetOtherSegmentName(std::string strOtherSegmentName);
 	//********************************************************************
 	/// 获得段对象
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	段对象名称
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	段对象名称
 	//********************************************************************
 	std::string GetOtherSegmentName();
 
 	//********************************************************************
 	/// 设置计算量段采用状态
-	/// @Author	Dong Min
-	/// @Date	2023-12-11
-	/// @Input
-	/// @Param	eType   段采用状态
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-12-11
+	/// @param[in]	eType   段采用状态
 	//********************************************************************
 	void SetSegmentStateToUse(EVASegmentState eType);
 	//********************************************************************
 	/// 获得计算量段采用状态
-	/// @Author	Dong Min
-	/// @Date	2023-12-11
-	/// @Return	段采用状态
+	/// @author	Dong Min
+	/// @date	2023-12-11
+	/// @return	段采用状态
 	//********************************************************************
 	EVASegmentState GetSegmentStateToUse();
 

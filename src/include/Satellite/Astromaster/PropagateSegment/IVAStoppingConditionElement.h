@@ -14,6 +14,7 @@ class IVAStoppingConditionCollection;
 
 ///
 /// 停止条件元素
+/// @ingroup by_maneuver
 ///
 class IATKOBJECT_API IVAStoppingConditionElement : public IComponentInfo
 {
@@ -35,64 +36,56 @@ public:
 
 	//********************************************************************
 	/// 移除停止条件控制变量
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	eParam  停止条件控制变量属性  
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	eParam  停止条件控制变量属性  
 	//********************************************************************
 	void DisableControlParameter(EVAControlStoppingCondition eParam);
 
 	//********************************************************************
 	/// 添加停止条件控制变量
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	eParam  停止条件控制变量属性  
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	eParam  停止条件控制变量属性  
 	//********************************************************************
 	void EnableControlParameter(EVAControlStoppingCondition eParam);
 
 	//********************************************************************
 	/// 查看停止条件控制变量是否添加
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	eParam  停止条件控制变量属性  
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	eParam  停止条件控制变量属性  
 	//********************************************************************
 	bool IsControlParameterEnabled(EVAControlStoppingCondition eParam);
 
 	//********************************************************************
 	/// 查看停止条件选中状态
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	bActive  停止条件选中状态
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	bActive  停止条件选中状态
 	//********************************************************************
 	void SetActive(bool bActive);
 	//********************************************************************
 	/// 获得停止条件选中状态
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	停止条件选中状态
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	停止条件选中状态
 	//********************************************************************
 	bool GetActive();
 
 	//********************************************************************
 	/// 获得停止条件控制变量是否可设置
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	停止条件控制变量是否可设置
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	停止条件控制变量是否可设置
 	//********************************************************************
 	bool GetControlParametersAvailable();
 
 	//********************************************************************
 	/// 获得停止条件控制变量属性
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	停止条件控制变量属性
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	停止条件控制变量属性
 	//********************************************************************
 	IVAStoppingConditionComponent* GetProperties();
 

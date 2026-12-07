@@ -16,6 +16,7 @@ class ICrdnProvider;
 
 ///
 /// 对象
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IAtkObject : public IClassInfo
 {

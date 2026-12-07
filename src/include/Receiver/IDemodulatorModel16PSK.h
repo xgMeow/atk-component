@@ -4,6 +4,7 @@
 
 ///
 /// 解调器模型 16PSK
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IDemodulatorModel16PSK :public IDemodulatorModel
 {

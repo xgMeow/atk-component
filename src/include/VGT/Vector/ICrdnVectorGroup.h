@@ -11,6 +11,7 @@ class CVGTVector;
 
 ///
 /// VGT向量集合
+/// @ingroup by_tool
 ///
 class IATKOBJECT_API ICrdnVectorGroup
 {
@@ -54,7 +55,6 @@ public:
 	/// @author	Gan Shu Long
 	/// @date	2026-06-02
 	/// @param[in]	strName 名称
-	/// @note 返回值：是否成功
 	//********************************************************************
 	void Remove(std::string strName);
 

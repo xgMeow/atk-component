@@ -8,6 +8,7 @@ class ICvBounds;
 
 ///
 /// 网格
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ICvGrid
 {

@@ -8,6 +8,7 @@ class CPreOrbitParam;
 
 ///
 /// 预报器位置速度设置
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IOrbitStateCartesian : public IOrbitState
 {

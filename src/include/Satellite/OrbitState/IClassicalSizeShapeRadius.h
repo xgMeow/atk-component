@@ -5,6 +5,7 @@ class CSatellite;
 
 ///
 /// 轨道根数远拱点半径和近拱点半径
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IClassicalSizeShapeRadius : public IClassicalSizeShape
 {

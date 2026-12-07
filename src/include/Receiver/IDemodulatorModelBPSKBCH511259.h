@@ -4,6 +4,7 @@
 
 ///
 /// 解调器模型 BPSKBCH_511_259
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IDemodulatorModelBPSKBCH511259 :public IDemodulatorModel
 {

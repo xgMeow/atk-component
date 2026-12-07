@@ -8,6 +8,7 @@ class IVORefCrdnCollection;
 
 ///
 /// 三维向量
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IVOVector
 {

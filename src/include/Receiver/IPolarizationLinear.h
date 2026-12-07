@@ -5,6 +5,7 @@ struct CCRAntenna;
 
 ///
 /// 线极化基类
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IPolarizationLinear :public IPolarization
 {

@@ -4,6 +4,7 @@
 
 ///
 /// 品质因子定义：响应时间
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IFmDefResponseTime :public IFmDefCompute
 {

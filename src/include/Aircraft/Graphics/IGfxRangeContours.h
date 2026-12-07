@@ -6,6 +6,7 @@ class ILevelAttributeCollection;
 
 ///
 /// 二维范围
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IGfxRangeContours
 {

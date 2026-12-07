@@ -7,6 +7,7 @@ class CQuaternion;
 
 ///
 /// 指向固定属性
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IOrientation :public IClassInfo
 {
@@ -94,9 +95,9 @@ public:
 	/// @author	Gan Shu Long
 	/// @date	2026-03-18
 	/// @param[in]	eEulerOrientationSequence  欧拉角序列 （根据该值确定获取对应序列的a/b/c值）
-	/// @param[in]	a	欧拉角a
-	/// @param[in]	b	欧拉角b
-	/// @param[in]	c	欧拉角c
+	/// @param[in]	a a	欧拉角a
+	/// @param[in]	b b	欧拉角b
+	/// @param[in]	c c	欧拉角c
 	//********************************************************************
 	void QueryEulerAngles(EEulerOrientationSequence &eEulerOrientationSequence, double &a, double &b, double &c);
 
@@ -104,10 +105,10 @@ public:
 	/// 获得 按四元数设置值
 	/// @author	Gan Shu Long
 	/// @date	2026-03-18
-	/// @param[in]	x  四元数x
-	/// @param[in]	y  四元数y
-	/// @param[in]	z  四元数z
-	/// @param[in]	s  四元数s
+	/// @param[in]	x x  四元数x
+	/// @param[in]	y y  四元数y
+	/// @param[in]	z z  四元数z
+	/// @param[in]	s s  四元数s
 	//********************************************************************
 	void QueryQuaternion(double &x, double &y, double &z, double &s);
 

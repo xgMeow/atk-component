@@ -11,6 +11,7 @@ class IVAProfile;
 
 ///
 /// 属性页约束集合
+/// @ingroup by_maneuver
 ///
 class IATKOBJECT_API IVADCResultCollection
 {
@@ -23,12 +24,11 @@ public:
 
 	//********************************************************************
 	/// 获得约束属性
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strObjectPath    段名
-	/// @Param	strResultPath    约束名称 
-	/// @Return	约束指针		
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strObjectPath    段名
+	/// @param[in]	strResultPath    约束名称 
+	/// @return	约束指针		
 	//********************************************************************
 	IVADCResult* GetResultByPaths(std::string strObjectPath, std::string strResultPath);
 

@@ -8,6 +8,7 @@
 
 ///
 /// VGT元素 天平动点
+/// @ingroup by_tool
 ///
 class IATKOBJECT_API ICrdnPointLibration :public ICrdnPoint
 {
@@ -26,7 +27,6 @@ public:
 	/// @author	Gan Shu Long
 	/// @date	2026-06-05
 	/// @param[in]	strCentralBodyPaths  次要天体列表
-	/// @return
 	//********************************************************************
 	err_t SetSecondaryBodies(std::vector<std::string> strCentralBodyPaths);
 

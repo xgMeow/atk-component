@@ -6,6 +6,7 @@ class CMissile;
 
 ///
 /// 发射仰角方位角落点
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeImpactLocationLaunchAzEl : public IVeImpactLocation
 {

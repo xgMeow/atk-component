@@ -13,6 +13,7 @@ class IVeGfxGroundEllipsesCollection;
 
 ///
 /// 火箭二维属性
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API ILvGraphics
 {

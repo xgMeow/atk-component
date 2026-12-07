@@ -5,6 +5,7 @@ class CLatLonAl;
 
 ///
 /// 纬经高落点
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeImpactLLA : public IVeImpact
 {

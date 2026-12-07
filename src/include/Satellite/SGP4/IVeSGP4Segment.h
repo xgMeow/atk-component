@@ -5,6 +5,7 @@ class CSatellite;
 
 ///
 /// SGP4段
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeSGP4Segment
 {

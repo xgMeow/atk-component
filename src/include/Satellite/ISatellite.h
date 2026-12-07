@@ -16,6 +16,7 @@ class IVeGroundEllipsesCollection;
 
 ///
 /// 卫星
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ISatellite :public IAtkObject
 {

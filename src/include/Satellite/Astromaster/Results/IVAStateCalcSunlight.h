@@ -9,6 +9,7 @@ class CAsStateCalc;
 
 ///
 /// 计算量Sunlight
+/// @ingroup by_maneuver
 ///
 class IATKOBJECT_API IVAStateCalcSunlight : public IComponentInfo
 {
@@ -26,18 +27,16 @@ public:
 
 	//********************************************************************
 	/// 设置参考航天器
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strReference   参考航天器名称,例:"Satellite/Satellite1"
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strReference   参考航天器名称,例:"Satellite/Satellite1"
 	//********************************************************************
 	void SetReference(std::string strReference);
 	//********************************************************************
 	/// 获得参考航天器名称
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	参考航天器名称
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	参考航天器名称
 	//********************************************************************
 	std::string GetReference();
 

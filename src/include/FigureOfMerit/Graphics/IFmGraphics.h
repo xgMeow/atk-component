@@ -6,6 +6,7 @@ class IFmGfxAttributes;
 
 ///
 /// 二维视图
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IFmGraphics
 {

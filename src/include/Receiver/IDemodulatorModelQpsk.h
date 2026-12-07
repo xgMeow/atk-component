@@ -4,6 +4,7 @@
 
 ///
 /// 解调器模型QPSK
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IDemodulatorModelQpsk :public IDemodulatorModel
 {

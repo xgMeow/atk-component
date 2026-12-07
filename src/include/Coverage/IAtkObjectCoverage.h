@@ -8,6 +8,7 @@ class IObjectCoverageFOM;
 
 ///
 /// 覆盖性
+/// @ingroup by_tool
 ///
 class IATKOBJECT_API IAtkObjectCoverage
 {

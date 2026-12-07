@@ -8,6 +8,7 @@ class ITransferFunctionPolynomialCollection;
 
 ///
 /// 转发发射器：基类
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IReTransmitterModel :public ITransmitterModel
 {

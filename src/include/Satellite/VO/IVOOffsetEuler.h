@@ -5,6 +5,7 @@ struct CGfxModel;
 
 ///
 /// 欧拉角
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IVOOffsetEuler
 {

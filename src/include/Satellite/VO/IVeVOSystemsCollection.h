@@ -9,6 +9,7 @@ class IVeVOSystemsElement;
 
 ///
 /// 相对轨迹集合
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IVeVOSystemsCollection
 {

@@ -7,6 +7,7 @@ class CObjManage;
 
 ///
 /// 区域目标列表
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ICvAreaTargetsCollection
 {

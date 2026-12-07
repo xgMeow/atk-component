@@ -8,6 +8,7 @@ class IVAManeuver;
 
 ///
 /// 机动段
+/// @ingroup by_maneuver
 ///
 class IATKOBJECT_API IVAMCSManeuver : public IVAMCSSegment
 {
@@ -20,65 +21,56 @@ public:
 
 	//********************************************************************
 	/// 移除控制变量
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	eParam  控制变量属性  
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	eParam  控制变量属性  
 	//********************************************************************
 	void DisableControlParameter(EVAControlManeuver eParam);
 
 	//********************************************************************
 	/// 添加控制变量
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	eParam  控制变量属性  
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	eParam  控制变量属性  
 	//********************************************************************
 	void EnableControlParameter(EVAControlManeuver eParam);
 
 	//********************************************************************
 	/// 查看控制变量是否添加
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	eParam  控制变量属性  
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	eParam  控制变量属性  
 	//********************************************************************
 	bool IsControlParameterEnabled(EVAControlManeuver eParam);
 
 	//********************************************************************
 	/// 设置机动段的机动类型
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	eManeuverType   机动类型
-	/// @Return				
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	eManeuverType   机动类型
 	//********************************************************************
 	void SetManeuverType(EVAManeuverType eManeuverType);
 
 	//********************************************************************
 	/// 获得机动类型
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return 机动类型
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return 机动类型
 	//********************************************************************
 	EVAManeuverType GetManeuverType();
 
 	//********************************************************************
 	/// 获得机动属性，脉冲或有限推力
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	机动属性
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	机动属性
 	//********************************************************************
 	IVAManeuver* GetManeuver();
 
 	//********************************************************************
 	/// 获得控制变量是否可得
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return 
+	/// @author	Dong Min
+	/// @date	2023-11-3
 	//********************************************************************
 	bool GetControlParametersAvailable();
 

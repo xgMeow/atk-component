@@ -8,6 +8,7 @@ class IGvVO;
 
 ///
 /// 车辆
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IGroundVehicle :public IAtkObject
 {

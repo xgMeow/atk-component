@@ -5,6 +5,7 @@ class CLatLonAlt;
 
 ///
 /// 经纬高位置
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ILLAPosition
 {

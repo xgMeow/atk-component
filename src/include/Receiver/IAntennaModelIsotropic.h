@@ -6,6 +6,7 @@ struct CCRAntenna;
 
 ///
 /// 天线模型 Isotropic
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IAntennaModelIsotropic :public IAntennaModel
 {

@@ -8,6 +8,7 @@ class IAdvCATAdvance;
 
 ///
 /// 高级接近分析
+/// @ingroup by_tool
 ///
 class IATKOBJECT_API IAdvCAT : public IAtkObject
 {
@@ -22,7 +23,6 @@ public:
 	/// 主配置指针
 	/// @author	Dong Min
 	/// @date	2025-04-28
-	/// @return	
 	//********************************************************************
 	IAdvCATMain* GetMain();
 
@@ -30,7 +30,6 @@ public:
 	/// 高级配置指针
 	/// @author	Dong Min
 	/// @date	2025-04-28
-	/// @return	
 	//********************************************************************
 		IAdvCATAdvance* GetAdvance();
 

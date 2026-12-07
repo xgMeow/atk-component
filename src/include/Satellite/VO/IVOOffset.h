@@ -7,6 +7,7 @@ class IVOOffsetEuler;
 
 ///
 /// 三维模型
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IVOOffset
 {

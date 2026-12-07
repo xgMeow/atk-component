@@ -11,6 +11,7 @@ template <typename T> class TWeakPtr;
 
 ///
 /// VGT元素基类
+/// @ingroup by_tool
 ///
 class IATKOBJECT_API ICrdn :public IClassInfo
 {

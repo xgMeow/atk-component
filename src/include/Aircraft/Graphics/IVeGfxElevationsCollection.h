@@ -6,6 +6,7 @@ class IVeGfxElevationsElement;
 
 ///
 /// 二维等高线分级列表
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IVeGfxElevationsCollection
 {
@@ -21,7 +22,6 @@ public:
 	/// @author	Gan Shu Long
 	/// @date	2026-01-06
 	/// @param[in]	dLevelDeg  分级deg
-	/// @return		
 	//********************************************************************
 	IVeGfxElevationsElement* AddLevel(double dLevelDeg);
 

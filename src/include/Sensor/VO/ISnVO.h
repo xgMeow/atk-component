@@ -9,6 +9,7 @@ class IVODataDisplayCollection;
 
 ///
 /// 传感器三维
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API ISnVO
 {

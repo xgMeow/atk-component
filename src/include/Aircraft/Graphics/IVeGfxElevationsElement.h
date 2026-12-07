@@ -5,6 +5,7 @@ struct CGfxContourAttri;
 
 ///
 /// 二维等高线分级元素
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IVeGfxElevationsElement
 {

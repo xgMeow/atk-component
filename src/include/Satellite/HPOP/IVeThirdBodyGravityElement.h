@@ -6,6 +6,7 @@ class CSatellite;
 
 ///
 /// 三体引力
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeThirdBodyGravityElement
 {

@@ -5,6 +5,7 @@ class CLaunchVehicle;
 
 ///
 /// 轨道初始状态
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeLvInitialState
 {

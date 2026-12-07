@@ -17,6 +17,7 @@ class IOrbitStateCoordinateSystem;
 
 ///
 /// 预报器坐标设置
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IOrbitState :public IClassInfo
 {

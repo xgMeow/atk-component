@@ -7,6 +7,7 @@ class CPlanet;
 
 ///
 /// 行星位置资源类型：中心天体
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IPlPosCentralBody : public IPositionSourceData
 {

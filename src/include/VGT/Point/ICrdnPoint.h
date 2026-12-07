@@ -5,6 +5,7 @@
 
 ///
 /// VGT元素基类 点
+/// @ingroup by_tool
 ///
 class IATKOBJECT_API ICrdnPoint :public ICrdn
 {

@@ -4,6 +4,7 @@ class CSatellite;
 
 ///
 /// 轨道根数纬度辐角
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IClassicalLocationArgumentOfLatitude : public IClassicalLocation
 {

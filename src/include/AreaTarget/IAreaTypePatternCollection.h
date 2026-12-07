@@ -7,6 +7,7 @@ struct AsTAtPos;
 
 ///
 /// 区域模式(边界坐标列表)
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IAreaTypePatternCollection :public IAreaTypeData
 {

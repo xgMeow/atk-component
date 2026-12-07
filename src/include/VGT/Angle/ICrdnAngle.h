@@ -5,6 +5,7 @@
 
 ///
 /// VGT元素基类 角
+/// @ingroup by_tool
 ///
 class IATKOBJECT_API ICrdnAngle :public ICrdn
 {

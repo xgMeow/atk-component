@@ -5,6 +5,7 @@ class IVeGfxAttributesBasic;
 
 ///
 /// 二维显示属性
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IVeGfxInterval
 {

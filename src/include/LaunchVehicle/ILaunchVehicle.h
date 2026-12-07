@@ -12,6 +12,7 @@ class ILvVO;
 
 ///
 /// 火箭
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ILaunchVehicle :public IAtkObject
 {

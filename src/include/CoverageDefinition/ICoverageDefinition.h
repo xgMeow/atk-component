@@ -8,6 +8,7 @@ class ICvGraphics;
 
 ///
 /// 覆盖定义
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ICoverageDefinition :public IAtkObject
 {

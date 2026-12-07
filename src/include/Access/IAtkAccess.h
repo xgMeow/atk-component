@@ -9,6 +9,7 @@ class CCTime;
 
 ///
 /// 可见性
+/// @ingroup by_tool
 ///
 class IATKOBJECT_API IAtkAccess
 {
@@ -37,7 +38,6 @@ public:
 	/// 获取可见性计算结果
 	/// @author	gan shu long
 	/// @date	2026-09-22
-	/// @return	
 	//********************************************************************
 	std::vector<std::vector<std::string>> ComputedAccessIntervalTimes();
 

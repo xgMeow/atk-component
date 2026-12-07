@@ -4,6 +4,7 @@
 
 ///
 /// 品质因子定义数据：最小重数
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IFmDefDataMinAssets :public IFmDefinitionData
 {

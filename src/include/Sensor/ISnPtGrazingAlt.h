@@ -6,6 +6,7 @@ class CSensor;
 
 ///
 /// 指向：入射高度
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ISnPtGrazingAlt : public ISnPointing
 {

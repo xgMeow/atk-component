@@ -8,6 +8,7 @@ class AsAcObjParam;
 
 ///
 /// 覆盖性对象集合
+/// @ingroup by_tool
 ///
 class IATKOBJECT_API ICvAssetListCollection
 {

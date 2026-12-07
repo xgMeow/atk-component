@@ -10,6 +10,7 @@ class IComponentInfo;
 
 ///
 /// 计算量集合
+/// @ingroup by_maneuver
 ///
 class IATKOBJECT_API IVACalcObjectCollection
 {
@@ -22,31 +23,26 @@ public:
 
 	//********************************************************************
 	/// 添加计算量条件
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strName   计算量条件名称，例：Eccentricity/Semimajor_Axis
-	/// @Return	返回计算量条件属性
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strName   计算量条件名称，例：Eccentricity/Semimajor_Axis
+	/// @return	返回计算量条件属性
 	//********************************************************************
 	IComponentInfo* Add(std::string strName);
 
 	//********************************************************************
 	/// 移除第nIndex个计算量条件
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	nIndex   按添加顺序，移除第nIndex个计算量条件
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	nIndex   按添加顺序，移除第nIndex个计算量条件
 	//********************************************************************
 	void Remove(int nIndex);
 
 	//********************************************************************
 	/// 移除指定名称的计算量条件
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strName  计算量条件名称，例：Eccentricity
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strName  计算量条件名称，例：Eccentricity
 	//********************************************************************
 	void Remove(std::string strName);
 

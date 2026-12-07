@@ -5,6 +5,7 @@
 
 ///
 /// 品质因子定义：可见约束
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IFmDefAccessConstraint :public IFmDefCompute
 {

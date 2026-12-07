@@ -11,6 +11,7 @@ class IVASpacecraftParameters;
 
 ///
 /// 初始段
+/// @ingroup by_maneuver
 ///
 class IATKOBJECT_API IVAMCSInitialState : public IVAMCSSegment
 {
@@ -23,115 +24,103 @@ public:
 
 	//********************************************************************
 	/// 移除控制变量
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	eParam  控制变量属性  
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	eParam  控制变量属性  
 	//********************************************************************
 	void DisableControlParameter(EVAControlInitState eParam);
 
 	//********************************************************************
 	/// 添加控制变量
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	eParam  控制变量属性  
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	eParam  控制变量属性  
 	//********************************************************************
 	void EnableControlParameter(EVAControlInitState eParam);
 
 	//********************************************************************
 	/// 查看控制变量是否添加
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	eParam  控制变量属性  
-	/// @Return	true-控制变量已添加
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	eParam  控制变量属性  
+	/// @return	true-控制变量已添加
 	//********************************************************************
 	bool IsControlParameterEnabled(EVAControlInitState eParam);
 
 	//********************************************************************
 	/// 设置段的坐标类型
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	eElementType   坐标类型
-	/// @Return				
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	eElementType   坐标类型
 	//********************************************************************
 	void SetElementType(EVAElementType eElementType);
 
 	//********************************************************************
 	/// 设置轨道历元
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strOrbitEpoch UTCG格式，例如"1 Jul 2009 15:00:00.000"
-	/// @Return				
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strOrbitEpoch UTCG格式，例如"1 Jul 2009 15:00:00.000"
 	//********************************************************************
 	void SetOrbitEpoch(std::string strOrbitEpoch);
 	//********************************************************************
 	/// 获得轨道历元
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	UTCG格式，例如"1 Jul 2009 15:00:00.000"
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	UTCG格式，例如"1 Jul 2009 15:00:00.000"
 	//********************************************************************
 	std::string GetOrbitEpoch();
 
 	//********************************************************************
 	/// 设置坐标系名称
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strCoordSysName 例如"CentralBody/Earth J2000"
-	/// @Return				
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strCoordSysName 例如"CentralBody/Earth J2000"
 	//********************************************************************
 	void SetCoordSystemName(std::string strCoordSysName);
 	//********************************************************************
 	/// 获得坐标系名称
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	例如"CentralBody/Earth J2000"
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	例如"CentralBody/Earth J2000"
 	//********************************************************************
 	std::string GetCoordSystemName();
 
 	//********************************************************************
 	/// 获得坐标属性
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	坐标指针
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	坐标指针
 	//********************************************************************
 	IVAElement* GetElement();
 
 	//********************************************************************
 	/// 获得坐标类型
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	坐标类型
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	坐标类型
 	//********************************************************************
 	EVAElementType GetElementType();
 
 	//********************************************************************
 	/// 获得推进剂参数
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	推进剂参数
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	推进剂参数
 	//********************************************************************
 	IVAFuelTank* GetFuelTank();
 
 	//********************************************************************
 	/// 获得航天器参数
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	航天器参数
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	航天器参数
 	//********************************************************************
 	IVASpacecraftParameters* GetSpacecraftParameters();
 
 	//********************************************************************
 	/// 获得控制变量是否可得
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return 
+	/// @author	Dong Min
+	/// @date	2023-11-3
 	//********************************************************************
 	bool GetControlParametersAvailable();
 

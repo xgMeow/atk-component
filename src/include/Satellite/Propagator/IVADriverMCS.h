@@ -8,6 +8,7 @@ class IVAMCSSegmentCollection;
 
 ///
 /// 机动规划预报器
+/// @ingroup by_maneuver
 ///
 class IATKOBJECT_API IVADriverMCS : public IVePropagator
 {

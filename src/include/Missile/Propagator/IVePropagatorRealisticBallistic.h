@@ -6,6 +6,7 @@ struct CObjData;
 
 ///
 /// 真实弹道学预报器
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVePropagatorRealisticBallistic :public IVePropagatorBallistic
 {

@@ -6,6 +6,7 @@ struct CGfxAttSphPlanetProj;
 
 ///
 /// 三维姿态球行星投影
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IPlanetProjection
 {

@@ -4,6 +4,7 @@ struct CGfxVehPass;
 
 ///
 /// 二维轨迹点类型
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IVeLeadTrailDataPoint : public IVeLeadTrailData
 { 

@@ -6,6 +6,7 @@ class CSensor;
 
 ///
 /// 瞄准类型：追踪
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ISnPtTrgtBsightTrack : public ISnPtTrgtBsight
 {

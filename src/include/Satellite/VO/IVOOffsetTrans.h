@@ -4,6 +4,7 @@ struct CGfxModel;
 
 ///
 /// 平移补偿
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IVOOffsetTrans
 {

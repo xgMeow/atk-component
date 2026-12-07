@@ -4,6 +4,7 @@
 
 ///
 /// 增量：固定飞行时间
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeLaunchControlFixedTimeOfFlight : public IVeLaunchControl
 {

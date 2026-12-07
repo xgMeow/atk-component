@@ -6,6 +6,7 @@ struct CCRAntenna;
 
 ///
 /// 天线模型 Parabolic
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IAntennaModelParabolic :public IAntennaModel
 {

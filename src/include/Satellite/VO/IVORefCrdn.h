@@ -9,6 +9,7 @@ struct CGfxVectorAttr;
 
 ///
 /// 三维向量属性
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IVORefCrdn
 {

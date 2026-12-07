@@ -11,6 +11,7 @@ class IRFFilterModel;
 
 ///
 /// 发射器模型：中等发射器
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ITransmitterModelMedium :public ITransmitterModel
 {

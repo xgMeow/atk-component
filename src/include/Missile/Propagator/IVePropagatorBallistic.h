@@ -12,6 +12,7 @@ class IVeImpactLocation;
 
 ///
 /// 弹道学预报器
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVePropagatorBallistic : public IVePropagator
 {

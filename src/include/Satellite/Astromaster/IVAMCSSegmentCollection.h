@@ -14,6 +14,7 @@ class IVAState;
 
 ///
 /// 段集合
+/// @ingroup by_maneuver
 ///
 class IATKOBJECT_API IVAMCSSegmentCollection
 {
@@ -26,42 +27,37 @@ public:
 
 	//********************************************************************
 	/// 插入段
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	eSegmentType  段类型
-	/// @Param	strSegmentName  插入段名称
-	/// @Param	strSegmentToInsertBefore  插入段位置，向后插入使用"-"，向前插入使用段名称
-	/// @Return	段属性
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	eSegmentType  段类型
+	/// @param[in]	strSegmentName  插入段名称
+	/// @param[in]	strSegmentToInsertBefore  插入段位置，向后插入使用"-"，向前插入使用段名称
+	/// @return	段属性
 	//********************************************************************
 	IVAMCSSegment* Insert(EVASegmentType eSegmentType, std::string strSegmentName, std::string strSegmentToInsertBefore);
 
 	//********************************************************************
 	/// 通过名称插入段
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strSegmentName  插入段的名称
-	/// @Param	strSegmentToInsertBefore  插入段位置，向后插入使用"-"，向前插入使用段名称
-	/// @Return	段属性
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strSegmentName  插入段的名称
+	/// @param[in]	strSegmentToInsertBefore  插入段位置，向后插入使用"-"，向前插入使用段名称
+	/// @return	段属性
 	//********************************************************************
 	IVAMCSSegment* InsertByName(std::string strSegmentName, std::string strSegmentToInsertBefore);
 
 	//********************************************************************
 	/// 移除指定名称的段
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	strSegmentNameToRemove  段名称
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	strSegmentNameToRemove  段名称
 	//********************************************************************
 	void Remove(std::string strSegmentNameToRemove);
 
 	//********************************************************************
 	/// 移除所有段
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
 	//********************************************************************
 	void RemoveAll();
 

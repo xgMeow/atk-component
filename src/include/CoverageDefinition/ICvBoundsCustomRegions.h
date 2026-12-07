@@ -7,6 +7,7 @@ class CObjManage;
 
 ///
 /// 自定义区域
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ICvBoundsCustomRegions :public ICvBounds
 {

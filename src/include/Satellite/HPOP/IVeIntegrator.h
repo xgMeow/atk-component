@@ -6,6 +6,7 @@ class IVeStepSizeControl;
 
 ///
 /// 积分算法
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeIntegrator
 {

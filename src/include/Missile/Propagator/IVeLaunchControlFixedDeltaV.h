@@ -4,6 +4,7 @@
 
 ///
 /// 增量：固定速度
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeLaunchControlFixedDeltaV : public IVeLaunchControl
 {

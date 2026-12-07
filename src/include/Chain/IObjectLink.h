@@ -6,6 +6,7 @@ class IAtkObject;
 
 ///
 /// 链接对象
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IObjectLink
 {

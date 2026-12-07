@@ -5,6 +5,7 @@
 
 ///
 /// VGT元素基类 轴
+/// @ingroup by_tool
 ///
 class IATKOBJECT_API ICrdnAxes :public ICrdn
 {

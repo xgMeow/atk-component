@@ -5,6 +5,7 @@
 
 ///
 /// VGT元素基类 系统
+/// @ingroup by_tool
 ///
 class IATKOBJECT_API ICrdnSystem :public ICrdn
 {

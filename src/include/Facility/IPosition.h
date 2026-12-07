@@ -7,6 +7,7 @@ struct CObjData;
 
 ///
 /// 位置
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IPosition : public ILocationData
 {
@@ -96,9 +97,9 @@ public:
 	/// 获取笛卡尔坐标
 	/// @author	Gan Shu Long
 	/// @date	2026-01-16
-	/// @param[in]	 x  坐标x
-	/// @param[in]	 y  坐标y
-	/// @param[in]	 z  坐标z
+	/// @param[in]	 x x  坐标x
+	/// @param[in]	 y y  坐标y
+	/// @param[in]	 z z  坐标z
 	//********************************************************************
 	void QueryCartesian(double & x, double & y, double & z);
 
@@ -183,10 +184,9 @@ private:
 	/// 更新信息到C对象
 	/// @author	Gan Shu Long
 	/// @date	2026-01-16
+	/// @param[in]	value0  
 	/// @param[in]	value1  
 	/// @param[in]	value2  
-	/// @note 参数 value3
-	/// @param value0
 	void updateInfoToCObj(double value0, double value1, double value2);
 							
 protected:

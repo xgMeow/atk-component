@@ -5,6 +5,7 @@
 
 ///
 /// 天线极化
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IPolarization :public IClassInfo
 {

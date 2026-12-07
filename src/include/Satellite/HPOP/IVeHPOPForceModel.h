@@ -9,6 +9,7 @@ class IVeHPOPSolarRadiationPressure;
 
 ///
 /// 轨道模型
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeHPOPForceModel
 {

@@ -4,6 +4,7 @@ class CSatellite;
 
 ///
 /// 轨道根数平近点角
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IClassicalLocationMeanAnomaly : public IClassicalLocation
 {

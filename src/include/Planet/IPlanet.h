@@ -11,6 +11,7 @@ class IPlVO;
 
 ///
 /// 行星
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IPlanet :public IAtkObject
 {

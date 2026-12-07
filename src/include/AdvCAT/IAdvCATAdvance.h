@@ -10,6 +10,7 @@ class ISatellite;
 
 ///
 /// 高级接近分析
+/// @ingroup by_tool
 ///
 class IATKOBJECT_API IAdvCATAdvance
 {

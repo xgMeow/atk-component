@@ -9,6 +9,7 @@ class IVeAttProfile;
 
 ///
 /// 标准姿态类型属性
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeStandardBasic
 {

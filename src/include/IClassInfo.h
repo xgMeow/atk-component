@@ -5,6 +5,7 @@ class CObjectBase;
 
 ///
 /// 基本属性
+/// @ingroup by_object
 ///
 #pragma warning(disable : 4251)
 class IATKOBJECT_API  IClassInfo
@@ -24,7 +25,6 @@ public:
 	/// @date	2025-06-24
 	/// @param[in]	strObjPath   属性设置路径
 	/// @param[in]	strValue   属性值
-	/// @return	
 	//********************************************************************
 	 bool	SetAttribute(std::string strObjPath, std::string strValue);
 	 
@@ -41,9 +41,6 @@ public:
 	 /// 对象参数设置界面
 	 /// @author	Dong Min
 	 /// @date	2025-12-01
-	 /// @note 参数 strObjPath：属性设置路径
-	 /// @note 参数 strValue：属性值
-	 /// @return	
 	 //********************************************************************
 	 virtual bool	SetUiParameter();
 

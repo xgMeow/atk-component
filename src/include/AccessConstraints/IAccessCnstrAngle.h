@@ -5,6 +5,7 @@ struct CObjData;
 
 ///
 /// 设置角度的约束
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IAccessCnstrAngle : public IAccessConstraint
 {

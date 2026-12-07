@@ -5,6 +5,7 @@ class CCoverageDefinition;
 
 ///
 /// 网格定义：经纬度
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ICvResolutionLatLon :public ICvResolution
 {

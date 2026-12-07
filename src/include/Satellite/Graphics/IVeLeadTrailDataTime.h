@@ -4,6 +4,7 @@ struct CGfxVehPass;
 
 ///
 /// 二维轨迹时间类型
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IVeLeadTrailDataTime : public IVeLeadTrailData
 {

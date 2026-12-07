@@ -5,6 +5,7 @@ class IVeGfxLeadTrailData;
 
 ///
 /// 二维轨迹
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IVeGfxOrbitPassData
 {

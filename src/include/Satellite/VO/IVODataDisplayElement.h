@@ -5,6 +5,7 @@ struct CGfxObjDataDisplay;
 
 ///
 /// 三维数据显示元素
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IVODataDisplayElement
 {

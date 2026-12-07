@@ -6,6 +6,7 @@ class ICartesian3Vector;
 
 ///
 /// 天线指向
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ICROrientation :public IOrientation
 {

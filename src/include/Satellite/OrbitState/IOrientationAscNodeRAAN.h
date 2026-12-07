@@ -4,6 +4,7 @@ class CSatellite;
 
 ///
 /// 轨道根数升交点赤经
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IOrientationAscNodeRAAN : public IOrientationAscNode
 { 

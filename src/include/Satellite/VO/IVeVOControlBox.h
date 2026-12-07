@@ -5,6 +5,7 @@ struct CGfxControlBox;
 
 ///
 /// 三维抵近控制盒
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IVeVOControlBox : public IVeVOProximityAreaObject
 {

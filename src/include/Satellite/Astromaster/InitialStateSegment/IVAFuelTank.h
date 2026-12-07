@@ -6,6 +6,7 @@ class CMCSFollow;
 
 ///
 /// 航天器参数推进剂质量
+/// @ingroup by_maneuver
 ///
 class IATKOBJECT_API IVAFuelTank
 {
@@ -18,18 +19,16 @@ public:
 
 	//********************************************************************
 	/// 设置推进剂质量
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Input
-	/// @Param	dFuelMass  推进剂质量，默认单位kg
-	/// @Return	
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @param[in]	dFuelMass  推进剂质量，默认单位kg
 	//********************************************************************
 	void SetFuelMass(double dFuelMass);
 	//********************************************************************
 	/// 获得推进剂质量
-	/// @Author	Dong Min
-	/// @Date	2023-11-3
-	/// @Return	推进剂质量，默认单位kg
+	/// @author	Dong Min
+	/// @date	2023-11-3
+	/// @return	推进剂质量，默认单位kg
 	//********************************************************************
 	double GetFuelMass();
 

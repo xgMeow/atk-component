@@ -4,6 +4,7 @@ class CSensor;
 
 ///
 /// 模式类型：矩形
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ISnRectangularPattern : public ISnPattern
 {

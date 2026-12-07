@@ -4,6 +4,7 @@ class CSatellite;
 
 ///
 /// 轨道根数周期和偏心率
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IClassicalSizeShapePeriod : public IClassicalSizeShape
 {

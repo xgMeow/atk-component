@@ -4,6 +4,7 @@
 
 ///
 /// 解调器模型 BPSKConv_4_3_8
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IDemodulatorModelBPSKConv438 :public IDemodulatorModel
 {

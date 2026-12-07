@@ -5,6 +5,7 @@ struct CCRSystemNoiseTemperature;
 class IAntennaNoiseTemperature;
 ///
 /// 系统噪声温度
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ISystemNoiseTemperature
 {

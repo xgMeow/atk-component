@@ -8,6 +8,7 @@ class IVODataDisplayElement;
 
 ///
 /// 三维数据显示集合
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IVODataDisplayCollection
 {

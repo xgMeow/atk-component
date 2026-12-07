@@ -7,6 +7,7 @@ class IFmGfxRampColor;
 
 ///
 /// 分级轮廓
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IFmGfxContours
 {

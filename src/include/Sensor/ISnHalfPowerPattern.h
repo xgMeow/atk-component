@@ -4,6 +4,7 @@ class CSensor;
 
 ///
 /// 模式类型：半功率
+/// @ingroup by_object
 ///
 class IATKOBJECT_API ISnHalfPowerPattern : public ISnPattern
 {

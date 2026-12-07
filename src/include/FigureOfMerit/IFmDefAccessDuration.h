@@ -4,6 +4,7 @@
 
 ///
 /// 品质因子定义：访问时长
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IFmDefAccessDuration :public IFmDefCompute
 {

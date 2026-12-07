@@ -5,6 +5,7 @@
 
 ///
 /// 覆盖性对象元素
+/// @ingroup by_tool
 ///
 class IATKOBJECT_API ICvAssetListElement
 {

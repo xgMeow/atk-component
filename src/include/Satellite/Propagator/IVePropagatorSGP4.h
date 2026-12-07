@@ -8,6 +8,7 @@ class ICrdnEventIntervalSmartInterval;
 
 ///
 /// SGP4预报器
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVePropagatorSGP4 : public IVePropagator
 {

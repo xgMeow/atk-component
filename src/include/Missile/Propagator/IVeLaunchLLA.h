@@ -5,6 +5,7 @@ class CLatLonAl;
 
 ///
 /// 纬经高发射点
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeLaunchLLA : public IVeLaunch
 {

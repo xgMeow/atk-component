@@ -5,6 +5,7 @@
 struct CVehEllipse;
 ///
 /// 椭圆数据
+/// @ingroup by_object
 ///
 class IATKOBJECT_API IVeEllipseDataElement
 {

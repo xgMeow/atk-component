@@ -13,6 +13,7 @@ class IAtkObject;
 
 ///
 /// 高级接近分析主配置
+/// @ingroup by_tool
 ///
 class IATKOBJECT_API IAdvCATMain
 {
@@ -287,7 +288,6 @@ public:
 	/// @date	2025-04-28
 	/// @param[in]	strStartTime  开始分析时间
 	/// @param[in]	strEndTime 结束分析时间
-	/// @note 返回值：姿态属性指针
 	//********************************************************************
 	void SetTimePeriod(std::string strStartTime, std::string strEndTime);
 

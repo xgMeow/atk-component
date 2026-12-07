@@ -7,6 +7,7 @@ class CCrdnTfm;
 
 ///
 /// 批量坐标转换
+/// @ingroup by_tool
 ///
 class IATKOBJECT_API IATKBatchCrdnTransform
 {
@@ -67,7 +68,6 @@ public:
 	/// @author	Gan Shu Long
 	/// @date	2026-07-03
 	/// @param[in]	strRelativeTimeStart  相对时间初试时间
-	/// @note 返回值：RELATIVE
 	//********************************************************************
 	void SetRelativeTimeStart(std::string strRelativeTimeStart);
 
@@ -87,7 +87,6 @@ public:
 	///     时间必须第一列，不需要设置
 	///     ePOSITION	位置
 	///     eVELOCITY	速度
-	/// @return	
 	//********************************************************************
 	bool SetCrdnTransformParam(std::vector<EDataSequence> vectorParams);
 
@@ -163,7 +162,6 @@ public:
 	/// @date	2026-07-03
 	/// @param[in]	strCentralBody  中心天体
 	/// @param[in]	strCoordinateSystem  系统
-	/// @return	
 	//********************************************************************
 	bool SetDstCoordinate(std::string strCentralBody, std::string strCoordinateSystem);
 
@@ -190,7 +188,6 @@ public:
 	/// @param[in]	eImportFileType  导入文件类型
 	///	    eTxt 文本
 	///	    eEPHEMERIS 星历      //导入星历文件时，默认就是相对时间
-	/// @return	
 	//********************************************************************
 	bool SetImportFileType(EImportExportFileType eImportFileType);
 
@@ -226,7 +223,6 @@ public:
 	/// @param[in]	eExportFileType  导出文件类型
 	///	    eTxt 文本
 	///	    eEPHEMERIS 星历
-	/// @return	
 	//********************************************************************
 	bool SetExportFileType(EImportExportFileType eExportFileType);
 
@@ -243,7 +239,6 @@ public:
 	/// @author	Gan Shu Long
 	/// @date	2026-07-03
 	/// @param[in]	strExportFilePath  导出文件路径
-	/// @return	
 	//********************************************************************
 	bool Export(std::string strExportFilePath);
 

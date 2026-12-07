@@ -5,6 +5,7 @@ struct CGfxContour;
 
 ///
 /// 三维等高线
+/// @ingroup by_vis
 ///
 class IATKOBJECT_API IVeVOElevContours
 {
